@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Fraunces', Georgia, serif;
+    --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+    /* Official Siniristilippu (Finnish Flag) inspired tokens */
+    --finland-blue: #002F6C;
+    --finland-blue-hover: #002352;
+    --finland-blue-soft: #EDF2F8;
+    --finland-snow: #FFFFFF;
+    --finland-frost: #F5F8FC;
+    --finland-border: #D9E2EE;
+    --finland-ink: #0B1E36;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #F2F6FC;
+    background-image:
+      linear-gradient(90deg, rgba(255, 255, 255, 0) 0%, rgba(0, 47, 108, 0.14) 24%, rgba(0, 47, 108, 0.20) 31%, rgba(0, 47, 108, 0.08) 42%, rgba(255, 255, 255, 0) 68%),
+      linear-gradient(180deg, rgba(255, 255, 255, 0.2) 0%, rgba(0, 47, 108, 0.15) 36%, rgba(0, 47, 108, 0.10) 52%, rgba(255, 255, 255, 0.3) 82%),
+      radial-gradient(ellipse 80% 60% at 28% 12%, rgba(0, 47, 108, 0.20) 0%, rgba(0, 47, 108, 0.07) 50%, rgba(255, 255, 255, 0) 85%),
+      radial-gradient(ellipse 75% 65% at 92% 85%, rgba(0, 47, 108, 0.14) 0%, rgba(255, 255, 255, 0) 75%);
+    background-attachment: fixed;
+    color: var(--finland-ink);
+  }
+
+  .finland-bg-gradient {
+    background-color: #F4F8FD;
+    background-image:
+      linear-gradient(90deg, rgba(255, 255, 255, 0) 0%, rgba(0, 47, 108, 0.14) 24%, rgba(0, 47, 108, 0.20) 31%, rgba(0, 47, 108, 0.08) 42%, rgba(255, 255, 255, 0) 68%),
+      linear-gradient(180deg, rgba(255, 255, 255, 0.2) 0%, rgba(0, 47, 108, 0.15) 36%, rgba(0, 47, 108, 0.10) 52%, rgba(255, 255, 255, 0.3) 82%),
+      radial-gradient(ellipse 80% 60% at 28% 12%, rgba(0, 47, 108, 0.20) 0%, rgba(0, 47, 108, 0.07) 50%, rgba(255, 255, 255, 0) 85%),
+      radial-gradient(ellipse 75% 65% at 92% 85%, rgba(0, 47, 108, 0.14) 0%, rgba(255, 255, 255, 0) 75%);
+    background-attachment: fixed;
+  }
+
+  h1, h2, .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  .font-mono-nums {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Subtle architectural Nordic cross hairline overlay for deep blue hero surfaces */
+.nordic-cross-surface {
+  position: relative;
+  background-color: #002F6C;
+}
+
+.nordic-cross-surface::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(to right, transparent 27%, rgba(255, 255, 255, 0.08) 27%, rgba(255, 255, 255, 0.08) 27.3%, transparent 27.3%),
+    linear-gradient(to bottom, transparent 36%, rgba(255, 255, 255, 0.08) 36%, rgba(255, 255, 255, 0.08) 36.5%, transparent 36.5%);
+}
+
+/* Crisp orthogonal Nordic divider */
+.nordic-cross-hairline {
+  background-image:
+    linear-gradient(to right, transparent 28%, #DCE5F0 28%, #DCE5F0 calc(28% + 1px), transparent calc(28% + 1px));
+}
+
+/* Smooth reduced motion respect */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
