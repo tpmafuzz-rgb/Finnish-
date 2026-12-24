@@ -10,11 +10,15 @@ export type DailyMinutesOption = 15 | 20 | 30;
 
 export type VocabStatus = "new" | "learning" | "confident";
 
+export type TeacherVoice = "Kore" | "Zephyr" | "Charon" | "Puck";
+
 export interface LearnerProfile {
   onboarded: boolean;
   dailyMinutes: DailyMinutesOption;
   moveDate: string | null; // ISO date string YYYY-MM-DD or null for "I'm not sure"
   audioPreference: "auto" | "browser" | "text-only";
+  teacherVoice?: TeacherVoice;
+  audioSpeed?: "clear" | "gentle";
   showPronunciationAids: boolean;
   createdAt: string;
 }

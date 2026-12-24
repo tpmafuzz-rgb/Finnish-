@@ -9,6 +9,8 @@ export const DEFAULT_PROFILE: LearnerProfile = {
   dailyMinutes: 20,
   moveDate: null,
   audioPreference: "auto",
+  teacherVoice: "Kore",
+  audioSpeed: "clear",
   showPronunciationAids: true,
   createdAt: new Date().toISOString(),
 };

@@ -35,6 +35,11 @@ import { SettingsView } from "./components/SettingsView";
 import { LessonViewer } from "./components/LessonViewer";
 import { PronunciationLabModal } from "./components/PronunciationLabModal";
 import { FinnishFlagMark } from "./components/FinnishFlagMark";
+import {
+  configureAudioDefaults,
+  refreshAudioManifest,
+  TtsProvider,
+} from "./utils/audio";
 
 export default function App() {
   const [profile, setProfile] = useState<LearnerProfile>(() => loadProfile());
@@ -48,13 +53,67 @@ export default function App() {
   const [activePracticePlanDay, setActivePracticePlanDay] = useState<number | null>(null);
   const [pronunciationLabOpen, setPronunciationLabOpen] = useState(false);
   const [aiAvailable, setAiAvailable] = useState(false);
+  const [ttsProvider, setTtsProvider] = useState<TtsProvider>("gemini");
 
   useEffect(() => {
+    let active = true;
+    let pollTimer: ReturnType<typeof setInterval> | null = null;
+
     fetch("/api/health")
-      .then((res) => (res.ok ? res.json() : { aiAvailable: false }))
-      .then((data) => setAiAvailable(Boolean(data?.aiAvailable)))
-      .catch(() => setAiAvailable(false));
-  }, []);
+      .then((res) => (res.ok ? res.json() : { aiAvailable: false, ttsProvider: "none" }))
+      .then((data) => {
+        if (!active) return;
+        setAiAvailable(Boolean(data?.aiAvailable));
+        const provider: TtsProvider =
+          data?.ttsProvider === "elevenlabs"
+            ? "elevenlabs"
+            : data?.ttsProvider === "gemini"
+            ? "gemini"
+            : "none";
+        setTtsProvider(provider);
+      })
+      .catch(() => {
+        if (!active) return;
+        setAiAvailable(false);
+        setTtsProvider("none");
+      });
+
+    void refreshAudioManifest();
+
+    const voice = profile.teacherVoice || "Kore";
+    pollTimer = setInterval(async () => {
+      try {
+        const res = await fetch(
+          `/api/audio/status?voice=${encodeURIComponent(voice)}`,
+          { cache: "no-store" }
+        );
+        if (!res.ok || !active) return;
+        const status = await res.json();
+        if (status?.generatedThisRun > 0) {
+          void refreshAudioManifest();
+        }
+        if (!status?.inProgress && pollTimer) {
+          clearInterval(pollTimer);
+          pollTimer = null;
+        }
+      } catch {
+        // Ignore transient status fetch errors
+      }
+    }, 5000);
+
+    return () => {
+      active = false;
+      if (pollTimer) clearInterval(pollTimer);
+    };
+  }, [profile.teacherVoice]);
+
+  useEffect(() => {
+    configureAudioDefaults({
+      teacherVoice: profile.teacherVoice || "Kore",
+      audioSpeed: profile.audioSpeed || "clear",
+      ttsProvider,
+    });
+  }, [profile.teacherVoice, profile.audioSpeed, ttsProvider]);
 
   function updateProfile(next: LearnerProfile) {
     setProfile(next);
@@ -422,6 +481,7 @@ export default function App() {
           <SettingsView
             profile={profile}
             aiAvailable={aiAvailable}
+            ttsProvider={ttsProvider}
             onUpdateProfile={updateProfile}
             onResetAll={() => {
               const fresh = resetOnboardingAndAll();

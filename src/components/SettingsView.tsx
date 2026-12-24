@@ -1,21 +1,149 @@
-import { useState } from "react";
-import { Info, RotateCcw } from "lucide-react";
-import { DailyMinutesOption, LearnerProfile } from "../types";
+import { useEffect, useState } from "react";
+import { CheckCircle2, Download, Info, Loader2, Pause, RotateCcw } from "lucide-react";
+import { DailyMinutesOption, LearnerProfile, TeacherVoice } from "../types";
+import { AudioButton } from "./AudioButton";
+import { refreshAudioManifest, TtsProvider } from "../utils/audio";
+
+const TEACHER_VOICES: { id: TeacherVoice; label: string; desc: string }[] = [
+  { id: "Kore", label: "Kore", desc: "Warm & calm female voice" },
+  { id: "Zephyr", label: "Zephyr", desc: "Bright & crisp female voice" },
+  { id: "Charon", label: "Charon", desc: "Deep & steady male voice" },
+  { id: "Puck", label: "Puck", desc: "Friendly & relaxed voice" },
+];
 
 interface SettingsViewProps {
   profile: LearnerProfile;
   aiAvailable: boolean;
+  ttsProvider?: TtsProvider;
   onUpdateProfile: (next: LearnerProfile) => void;
   onResetAll: () => void;
+}
+
+interface AudioDownloadStatus {
+  provider: TtsProvider;
+  elevenLabsConfigured: boolean;
+  geminiConfigured: boolean;
+  voice: string;
+  totalPhrases: number;
+  cachedForVoice: number;
+  cachedAnyVoice: number;
+  inProgress: boolean;
+  currentIndex: number;
+  currentTotal: number;
+  generatedThisRun: number;
+  lastError: string | null;
+  lastCompletedAt: string | null;
 }
 
 export function SettingsView({
   profile,
   aiAvailable,
+  ttsProvider = "gemini",
   onUpdateProfile,
   onResetAll,
 }: SettingsViewProps) {
   const [confirmResetAll, setConfirmResetAll] = useState(false);
+  const [audioStatus, setAudioStatus] = useState<AudioDownloadStatus | null>(null);
+  const [downloadStarting, setDownloadStarting] = useState(false);
+  const activeVoice = profile.teacherVoice || "Kore";
+
+  useEffect(() => {
+    let active = true;
+    const fetchStatus = async () => {
+      try {
+        const res = await fetch(
+          `/api/audio/status?voice=${encodeURIComponent(activeVoice)}`,
+          { cache: "no-store" }
+        );
+        if (!res.ok) return;
+        const data = (await res.json()) as AudioDownloadStatus;
+        if (!active) return;
+        setAudioStatus(data);
+        if (!data.inProgress && data.generatedThisRun > 0) {
+          void refreshAudioManifest();
+        }
+      } catch {
+        // Ignore transient status fetch errors
+      }
+    };
+
+    void fetchStatus();
+    return () => {
+      active = false;
+    };
+  }, [activeVoice]);
+
+  const isDownloading = Boolean(audioStatus?.inProgress);
+  useEffect(() => {
+    if (!isDownloading) return;
+    let active = true;
+    const timer = setInterval(async () => {
+      try {
+        const res = await fetch(
+          `/api/audio/status?voice=${encodeURIComponent(activeVoice)}`,
+          { cache: "no-store" }
+        );
+        if (!res.ok) return;
+        const data = (await res.json()) as AudioDownloadStatus;
+        if (!active) return;
+        setAudioStatus(data);
+        if (!data.inProgress) {
+          void refreshAudioManifest();
+        }
+      } catch {
+        // Ignore transient polling errors
+      }
+    }, 1500);
+    return () => {
+      active = false;
+      clearInterval(timer);
+    };
+  }, [activeVoice, isDownloading]);
+
+  async function handleStartPredownload() {
+    setDownloadStarting(true);
+    try {
+      const res = await fetch("/api/audio/predownload", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ voice: activeVoice }),
+      });
+      if (res.ok) {
+        const statusRes = await fetch(
+          `/api/audio/status?voice=${encodeURIComponent(activeVoice)}`,
+          { cache: "no-store" }
+        );
+        if (statusRes.ok) {
+          setAudioStatus((await statusRes.json()) as AudioDownloadStatus);
+        }
+      }
+    } finally {
+      setDownloadStarting(false);
+    }
+  }
+
+  async function handleStopPredownload() {
+    try {
+      await fetch("/api/audio/predownload/stop", { method: "POST" });
+      const statusRes = await fetch(
+        `/api/audio/status?voice=${encodeURIComponent(activeVoice)}`,
+        { cache: "no-store" }
+      );
+      if (statusRes.ok) {
+        setAudioStatus((await statusRes.json()) as AudioDownloadStatus);
+      }
+      void refreshAudioManifest();
+    } catch {
+      // Safe no-op
+    }
+  }
+
+  const totalPhrases = audioStatus?.totalPhrases || 193;
+  const cachedCount = audioStatus?.inProgress
+    ? Math.max(audioStatus.cachedForVoice, audioStatus.currentIndex)
+    : audioStatus?.cachedForVoice || 0;
+  const missingCount = Math.max(0, totalPhrases - cachedCount);
+  const progressPct = Math.min(100, Math.round((cachedCount / totalPhrases) * 100));
 
   return (
     <div className="space-y-6 max-w-3xl">
@@ -127,6 +255,180 @@ export function SettingsView({
                 </span>
               </button>
             ))}
+          </div>
+
+          <div className="space-y-3 pt-2">
+            <div>
+              <p className="text-sm font-semibold text-[#0B1E36]">
+                Finnish teacher voice
+              </p>
+              <p className="text-xs text-slate-600 mt-0.5">
+                {ttsProvider === "elevenlabs"
+                  ? "Studio multilingual voice active with automatic fallback. "
+                  : "Natural Finnish teacher voice active. "}
+                Every saved phrase includes a dedicated <span className="font-medium text-[#0B1E36]">0.68× Slow</span> MP3 recording with natural pitch that works smoothly on every phone and browser.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
+              {TEACHER_VOICES.map((v) => {
+                const selected = (profile.teacherVoice || "Kore") === v.id;
+                return (
+                  <button
+                    key={v.id}
+                    type="button"
+                    onClick={() =>
+                      onUpdateProfile({ ...profile, teacherVoice: v.id })
+                    }
+                    className={`rounded-xl border p-3 text-left transition-colors ${
+                      selected
+                        ? "border-[#002F6C] bg-[#EDF2F8] text-[#002F6C]"
+                        : "border-[#D9E2EE] bg-white text-[#0B1E36] hover:bg-[#EDF2F8]/60"
+                    }`}
+                  >
+                    <span className="block text-sm font-semibold">{v.label}</span>
+                    <span className="block text-xs text-slate-600 mt-0.5">
+                      {v.desc}
+                    </span>
+                  </button>
+                );
+              })}
+            </div>
+
+            <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-[#D9E2EE] bg-[#F5F8FC] p-3.5">
+              <div className="space-y-0.5">
+                <p className="text-xs font-semibold text-[#0B1E36]">
+                  Preview: “Hyvää huomenta! Puhun vähän suomea.”
+                </p>
+                <p className="text-xs text-slate-600">
+                  Good morning! I speak a little Finnish.
+                </p>
+              </div>
+              <AudioButton
+                text="Hyvää huomenta! Puhun vähän suomea."
+                preference={profile.audioPreference}
+                voice={profile.teacherVoice || "Kore"}
+                compact
+              />
+            </div>
+
+            {/* Pre-downloaded offline teacher audio library */}
+            <div className="rounded-xl border border-[#D9E2EE] bg-white p-4 space-y-3">
+              <div className="flex flex-wrap items-start justify-between gap-3">
+                <div className="space-y-0.5">
+                  <p className="text-sm font-semibold text-[#0B1E36]">
+                    Pre-downloaded teacher audio ({activeVoice})
+                  </p>
+                  <p className="text-xs text-slate-600">
+                    Downloads automatically in the background by default so Listen and 0.68× Slow MP3s play instantly with zero setup.
+                  </p>
+                </div>
+                <span className="font-mono-nums text-xs font-semibold text-[#002F6C] bg-[#EDF2F8] rounded-md px-2.5 py-1 whitespace-nowrap">
+                  {cachedCount} / {totalPhrases}
+                </span>
+              </div>
+
+              <div className="h-2 w-full rounded-full bg-[#EDF2F8] overflow-hidden">
+                <div
+                  className="h-full bg-[#002F6C] transition-all duration-300"
+                  style={{ width: `${progressPct}%` }}
+                />
+              </div>
+
+              <div className="flex flex-wrap items-center gap-2.5">
+                {audioStatus?.inProgress ? (
+                  <button
+                    type="button"
+                    onClick={handleStopPredownload}
+                    className="inline-flex min-h-[40px] items-center gap-2 rounded-lg border border-[#002F6C] bg-[#002F6C] px-3.5 text-xs font-semibold text-white hover:bg-[#002352]"
+                  >
+                    <Loader2 className="h-3.5 w-3.5 animate-spin" />
+                    <span>Auto-downloading ({cachedCount}/{totalPhrases})</span>
+                    <Pause className="h-3.5 w-3.5 ml-1" />
+                  </button>
+                ) : missingCount === 0 && audioStatus ? (
+                  <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#002F6C]">
+                    <CheckCircle2 className="h-4 w-4" />
+                    <span>All {totalPhrases} phrases and slow versions are saved and ready!</span>
+                  </span>
+                ) : (
+                  <button
+                    type="button"
+                    disabled={downloadStarting || ttsProvider === "none"}
+                    onClick={handleStartPredownload}
+                    className="inline-flex min-h-[40px] items-center gap-2 rounded-lg border border-[#002F6C] bg-[#002F6C] px-3.5 text-xs font-semibold text-white hover:bg-[#002352] disabled:opacity-60"
+                  >
+                    {downloadStarting ? (
+                      <Loader2 className="h-3.5 w-3.5 animate-spin" />
+                    ) : (
+                      <Download className="h-3.5 w-3.5" />
+                    )}
+                    <span>
+                      {cachedCount > 0
+                        ? `Download remaining (${missingCount})`
+                        : `Pre-download all ${totalPhrases} phrases`}
+                    </span>
+                  </button>
+                )}
+
+                {audioStatus && !audioStatus.elevenLabsConfigured && missingCount > 0 && (
+                  <span className="text-xs text-slate-600">
+                    Tip: Add <span className="font-medium text-[#0B1E36]">ELEVENLABS_API_KEY</span> in Settings &gt; Secrets to download all {totalPhrases} studio clips at once.
+                  </span>
+                )}
+              </div>
+
+              {audioStatus?.lastError && (
+                <p className="text-xs text-amber-900 bg-amber-50 border border-amber-200 rounded-lg px-3 py-2 leading-relaxed">
+                  {audioStatus.lastError}
+                </p>
+              )}
+            </div>
+
+            <div className="space-y-2 pt-1">
+              <p className="text-sm font-semibold text-[#0B1E36]">
+                Default “Listen” speed
+              </p>
+              <div className="grid grid-cols-2 gap-2.5">
+                {(
+                  [
+                    {
+                      id: "clear",
+                      label: "Clear teacher pace (1.0×)",
+                      desc: "Unhurried native Finnish rhythm",
+                    },
+                    {
+                      id: "gentle",
+                      label: "Gentle slower (0.88×)",
+                      desc: "Easier for catching vowel length",
+                    },
+                  ] as const
+                ).map((sp) => {
+                  const selected = (profile.audioSpeed || "clear") === sp.id;
+                  return (
+                    <button
+                      key={sp.id}
+                      type="button"
+                      onClick={() =>
+                        onUpdateProfile({ ...profile, audioSpeed: sp.id })
+                      }
+                      className={`rounded-xl border p-3 text-left transition-colors ${
+                        selected
+                          ? "border-[#002F6C] bg-[#EDF2F8] text-[#002F6C]"
+                          : "border-[#D9E2EE] bg-white text-[#0B1E36] hover:bg-[#EDF2F8]/60"
+                      }`}
+                    >
+                      <span className="block text-xs sm:text-sm font-semibold">
+                        {sp.label}
+                      </span>
+                      <span className="block text-xs text-slate-600 mt-0.5">
+                        {sp.desc}
+                      </span>
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
           </div>
 
           <label className="flex items-center gap-3 pt-2 cursor-pointer">
