@@ -185,6 +185,18 @@ export function getBundledManifestCount(voice?: string): {
   return { total: uniqueTexts.size, forVoice: voiceTexts.size };
 }
 
+export function getBundledTtsProvider(): TtsProvider {
+  let hasElevenLabs = false;
+  let hasGemini = false;
+  for (const entry of manifestMap.values()) {
+    if (entry.provider === "elevenlabs") hasElevenLabs = true;
+    else hasGemini = true;
+  }
+  if (hasElevenLabs) return "elevenlabs";
+  if (hasGemini) return "gemini";
+  return "none";
+}
+
 export async function refreshAudioManifest(): Promise<number> {
   const staticManifestUrl = resolveLocalAudioUrl("/audio/manifest.json");
   const candidates = ["/api/audio/manifest", staticManifestUrl];
@@ -653,8 +665,25 @@ export async function playFinnishAudio(
               revokeOnFinish: true,
               onStage: onStageChange,
             });
-          } catch {
-            // Fall through to direct MP3 URL / API fallback
+          } catch (err) {
+            if (myToken !== playbackToken) {
+              return { ok: true, source, cancelled: true };
+            }
+            const errName = err instanceof Error ? err.name : "";
+            if (errName === "NotAllowedError") {
+              onStageChange?.("idle");
+              return {
+                ok: false,
+                source,
+                message: "Audio is ready — tap Listen again to play the ElevenLabs teacher voice.",
+              };
+            }
+            onStageChange?.("idle");
+            return {
+              ok: false,
+              source,
+              message: "Could not play the teacher recording in this browser.",
+            };
           }
         }
       }

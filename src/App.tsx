@@ -39,6 +39,7 @@ import {
   configureAudioDefaults,
   refreshAudioManifest,
   prefetchAudioPack,
+  getBundledTtsProvider,
   TtsProvider,
 } from "./utils/audio";
 
@@ -54,29 +55,38 @@ export default function App() {
   const [activePracticePlanDay, setActivePracticePlanDay] = useState<number | null>(null);
   const [pronunciationLabOpen, setPronunciationLabOpen] = useState(false);
   const [aiAvailable, setAiAvailable] = useState(false);
-  const [ttsProvider, setTtsProvider] = useState<TtsProvider>("gemini");
+  const [ttsProvider, setTtsProvider] = useState<TtsProvider>(() => getBundledTtsProvider());
 
   useEffect(() => {
     let active = true;
     let pollTimer: ReturnType<typeof setInterval> | null = null;
 
     fetch("/api/health")
-      .then((res) => (res.ok ? res.json() : { aiAvailable: false, ttsProvider: "none" }))
+      .then(async (res) => {
+        const ct = res.headers.get("content-type") || "";
+        if (!res.ok || !ct.includes("json")) return null;
+        return res.json();
+      })
       .then((data) => {
         if (!active) return;
+        if (!data) {
+          setAiAvailable(false);
+          setTtsProvider(getBundledTtsProvider());
+          return;
+        }
         setAiAvailable(Boolean(data?.aiAvailable));
         const provider: TtsProvider =
           data?.ttsProvider === "elevenlabs"
             ? "elevenlabs"
             : data?.ttsProvider === "gemini"
             ? "gemini"
-            : "none";
+            : getBundledTtsProvider();
         setTtsProvider(provider);
       })
       .catch(() => {
         if (!active) return;
         setAiAvailable(false);
-        setTtsProvider("none");
+        setTtsProvider(getBundledTtsProvider());
       });
 
     void refreshAudioManifest();
