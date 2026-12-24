@@ -1,4 +1,4 @@
-import { PlanDayItem } from "../types";
+import type { PlanDayItem } from "../types.ts";
 
 export const WEEK_META: Record<1 | 2 | 3 | 4, { title: string; summary: string }> = {
   1: {

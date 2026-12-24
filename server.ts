@@ -841,6 +841,18 @@ async function startServer() {
       dotfiles: "ignore",
     })
   );
+  const distAudioDir = path.resolve(__dirname, "dist", "audio");
+  if (fs.existsSync(distAudioDir)) {
+    app.use(
+      "/audio",
+      express.static(distAudioDir, {
+        maxAge: "30d",
+        acceptRanges: true,
+        index: false,
+        dotfiles: "ignore",
+      })
+    );
+  }
 
   // Health & AI availability check (never exposes secrets)
   app.get("/api/health", (_req, res) => {

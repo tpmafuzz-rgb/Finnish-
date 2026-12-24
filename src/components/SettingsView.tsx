@@ -2,7 +2,11 @@ import { useEffect, useState } from "react";
 import { CheckCircle2, Download, Info, Loader2, Pause, RotateCcw } from "lucide-react";
 import { DailyMinutesOption, LearnerProfile, TeacherVoice } from "../types";
 import { AudioButton } from "./AudioButton";
-import { refreshAudioManifest, TtsProvider } from "../utils/audio";
+import {
+  getBundledManifestCount,
+  refreshAudioManifest,
+  TtsProvider,
+} from "../utils/audio";
 
 const TEACHER_VOICES: { id: TeacherVoice; label: string; desc: string }[] = [
   { id: "Kore", label: "Kore", desc: "Warm & calm female voice" },
@@ -138,10 +142,13 @@ export function SettingsView({
     }
   }
 
-  const totalPhrases = audioStatus?.totalPhrases || 193;
-  const cachedCount = audioStatus?.inProgress
-    ? Math.max(audioStatus.cachedForVoice, audioStatus.currentIndex)
-    : audioStatus?.cachedForVoice || 0;
+  const bundledCounts = getBundledManifestCount(activeVoice);
+  const totalPhrases = audioStatus?.totalPhrases || bundledCounts.total || 193;
+  const cachedCount = audioStatus
+    ? audioStatus.inProgress
+      ? Math.max(audioStatus.cachedForVoice, audioStatus.currentIndex, bundledCounts.forVoice)
+      : Math.max(audioStatus.cachedForVoice, bundledCounts.forVoice)
+    : bundledCounts.forVoice || bundledCounts.total;
   const missingCount = Math.max(0, totalPhrases - cachedCount);
   const progressPct = Math.min(100, Math.round((cachedCount / totalPhrases) * 100));
 
@@ -346,7 +353,7 @@ export function SettingsView({
                     <span>Auto-downloading ({cachedCount}/{totalPhrases})</span>
                     <Pause className="h-3.5 w-3.5 ml-1" />
                   </button>
-                ) : missingCount === 0 && audioStatus ? (
+                ) : missingCount === 0 && (audioStatus || bundledCounts.total > 0) ? (
                   <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#002F6C]">
                     <CheckCircle2 className="h-4 w-4" />
                     <span>All {totalPhrases} phrases and slow versions are saved and ready!</span>

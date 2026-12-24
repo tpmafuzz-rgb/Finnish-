@@ -1,4 +1,5 @@
 import { TeacherVoice } from "../types";
+import bundledAudioManifest from "../data/bundledAudioManifest.json";
 
 export type TtsProvider = "elevenlabs" | "gemini" | "none";
 
@@ -66,39 +67,77 @@ function isSafeLocalAudioUrl(url: unknown): url is string {
   return typeof url === "string" && /^\/audio\/[a-f0-9]{16}(?:_slow)?\.mp3$/.test(url);
 }
 
-export async function refreshAudioManifest(): Promise<number> {
-  try {
-    const res = await fetch("/api/audio/manifest", { cache: "no-store" });
-    if (!res.ok) return manifestMap.size;
-    const data = await res.json();
-    const entries = data?.entries;
-    if (entries && typeof entries === "object") {
-      manifestMap.clear();
-      for (const [k, raw] of Object.entries(entries)) {
-        const entry = raw as Partial<ManifestAudioEntry> | null;
-        if (
-          entry &&
-          isSafeLocalAudioUrl(entry.normalUrl) &&
-          isSafeLocalAudioUrl(entry.slowUrl) &&
-          typeof entry.voice === "string" &&
-          typeof entry.text === "string"
-        ) {
-          const provider: "elevenlabs" | "gemini" =
-            entry.provider === "elevenlabs" ? "elevenlabs" : "gemini";
-          manifestMap.set(k, {
-            key: k,
-            text: entry.text,
-            provider,
-            voice: entry.voice,
-            model: typeof entry.model === "string" ? entry.model : "",
-            normalUrl: entry.normalUrl,
-            slowUrl: entry.slowUrl,
-          });
-        }
-      }
+function resolveLocalAudioUrl(url: string): string {
+  const base = (import.meta.env?.BASE_URL || "/").replace(/\/+$/, "/");
+  return `${base}${url.replace(/^\/+/, "")}`;
+}
+
+function hydrateManifestEntries(entries: unknown): number {
+  if (!entries || typeof entries !== "object") return 0;
+  let loaded = 0;
+  for (const [k, raw] of Object.entries(entries as Record<string, unknown>)) {
+    const entry = raw as Partial<ManifestAudioEntry> | null;
+    if (
+      entry &&
+      isSafeLocalAudioUrl(entry.normalUrl) &&
+      isSafeLocalAudioUrl(entry.slowUrl) &&
+      typeof entry.voice === "string" &&
+      typeof entry.text === "string"
+    ) {
+      const provider: "elevenlabs" | "gemini" =
+        entry.provider === "elevenlabs" ? "elevenlabs" : "gemini";
+      manifestMap.set(k, {
+        key: k,
+        text: entry.text,
+        provider,
+        voice: entry.voice,
+        model: typeof entry.model === "string" ? entry.model : "",
+        normalUrl: entry.normalUrl,
+        slowUrl: entry.slowUrl,
+      });
+      loaded += 1;
     }
-  } catch {
-    // Keep existing manifest entries on transient network errors
+  }
+  return loaded;
+}
+
+// Seed synchronously from the bundled manifest so ALL 193 studio phrases work
+// immediately on static hosts (GitHub Pages, Vercel, Netlify), offline, and full-stack deployments.
+hydrateManifestEntries(
+  (bundledAudioManifest as { entries?: Record<string, unknown> })?.entries
+);
+
+export function getBundledManifestCount(voice?: string): {
+  total: number;
+  forVoice: number;
+} {
+  const uniqueTexts = new Set<string>();
+  const voiceTexts = new Set<string>();
+  for (const entry of manifestMap.values()) {
+    uniqueTexts.add(entry.text);
+    if (!voice || entry.voice === voice) {
+      voiceTexts.add(entry.text);
+    }
+  }
+  return { total: uniqueTexts.size, forVoice: voiceTexts.size };
+}
+
+export async function refreshAudioManifest(): Promise<number> {
+  const staticManifestUrl = resolveLocalAudioUrl("/audio/manifest.json");
+  const candidates = ["/api/audio/manifest", staticManifestUrl];
+
+  for (const url of candidates) {
+    try {
+      const res = await fetch(url, { cache: "no-store" });
+      if (!res.ok) continue;
+      const contentType = res.headers.get("content-type") || "";
+      if (!contentType.includes("json")) continue;
+      const data = await res.json();
+      const loaded = hydrateManifestEntries(data?.entries);
+      if (loaded > 0) return manifestMap.size;
+    } catch {
+      // Try next candidate or keep synchronously bundled manifest entries
+    }
   }
   return manifestMap.size;
 }
@@ -109,10 +148,19 @@ function findManifestEntry(
 ): ManifestAudioEntry | null {
   const elKey = makeManifestKey("elevenlabs", voice, normalizedText);
   const gmKey = makeManifestKey("gemini", voice, normalizedText);
+  const bundledKoreEl = makeManifestKey("elevenlabs", "Kore", normalizedText);
+  const bundledKoreGm = makeManifestKey("gemini", "Kore", normalizedText);
+
   if (defaultTtsProvider === "elevenlabs") {
-    return manifestMap.get(elKey) || null;
+    return manifestMap.get(elKey) || manifestMap.get(bundledKoreEl) || null;
   }
-  return manifestMap.get(elKey) || manifestMap.get(gmKey) || null;
+  return (
+    manifestMap.get(elKey) ||
+    manifestMap.get(gmKey) ||
+    manifestMap.get(bundledKoreEl) ||
+    manifestMap.get(bundledKoreGm) ||
+    null
+  );
 }
 
 function setMemoryCache(key: string, value: CachedClip): void {
@@ -517,7 +565,9 @@ export async function playFinnishAudio(
     // 1. Instant path: play pre-downloaded server-mastered MP3 (dedicated _slow.mp3 works on 100% of phones & browsers!)
     const manifestEntry = findManifestEntry(voice, normalizedText);
     if (manifestEntry) {
-      const targetUrl = slow ? manifestEntry.slowUrl : manifestEntry.normalUrl;
+      const targetUrl = resolveLocalAudioUrl(
+        slow ? manifestEntry.slowUrl : manifestEntry.normalUrl
+      );
       const source: "elevenlabs" | "gemini-tts" =
         manifestEntry.provider === "elevenlabs" ? "elevenlabs" : "gemini-tts";
       const rate = slow ? 1.0 : defaultAudioSpeed === "gentle" ? 0.88 : 1.0;
@@ -526,8 +576,7 @@ export async function playFinnishAudio(
           onStage: onStageChange,
         });
       } catch {
-        // Fall through to re-fetch if a file disappeared from disk
-        manifestMap.delete(manifestEntry.key);
+        // Fall through to live API if the static MP3 could not be fetched
       }
     }
 
@@ -579,7 +628,9 @@ export async function playFinnishAudio(
             normalUrl: data.normalUrl,
             slowUrl: data.slowUrl,
           });
-          const targetUrl = slow ? data.slowUrl : data.normalUrl;
+          const targetUrl = resolveLocalAudioUrl(
+            slow ? data.slowUrl : data.normalUrl
+          );
           const rate = slow ? 1.0 : defaultAudioSpeed === "gentle" ? 0.88 : 1.0;
           try {
             return await playAudioElement(targetUrl, rate, source, myToken, {

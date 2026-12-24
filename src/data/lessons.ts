@@ -1,4 +1,4 @@
-import { LessonData } from "../types";
+import type { LessonData } from "../types.ts";
 
 export const LESSONS: LessonData[] = [
   {

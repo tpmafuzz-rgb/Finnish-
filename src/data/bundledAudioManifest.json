@@ -1,0 +1,1935 @@
+{
+  "version": 1,
+  "entries": {
+    "elevenlabs:Kore:Hyvää huomenta! Puhun vähän suomea.": {
+      "key": "elevenlabs:Kore:Hyvää huomenta! Puhun vähän suomea.",
+      "text": "Hyvää huomenta! Puhun vähän suomea.",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/82f0add1c9e217b3.mp3",
+      "slowUrl": "/audio/82f0add1c9e217b3_slow.mp3",
+      "createdAt": "2026-12-24T09:11:46.564Z"
+    },
+    "elevenlabs:Kore:äiti": {
+      "key": "elevenlabs:Kore:äiti",
+      "text": "äiti",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/d6831e374f554a3e.mp3",
+      "slowUrl": "/audio/d6831e374f554a3e_slow.mp3",
+      "createdAt": "2026-12-24T09:11:47.651Z"
+    },
+    "elevenlabs:Kore:yö": {
+      "key": "elevenlabs:Kore:yö",
+      "text": "yö",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/285b79133edb5932.mp3",
+      "slowUrl": "/audio/285b79133edb5932_slow.mp3",
+      "createdAt": "2026-12-24T09:11:48.601Z"
+    },
+    "elevenlabs:Kore:kiitos": {
+      "key": "elevenlabs:Kore:kiitos",
+      "text": "kiitos",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/3410dd5ce0dfdd03.mp3",
+      "slowUrl": "/audio/3410dd5ce0dfdd03_slow.mp3",
+      "createdAt": "2026-12-24T09:11:49.755Z"
+    },
+    "elevenlabs:Kore:Suomi": {
+      "key": "elevenlabs:Kore:Suomi",
+      "text": "Suomi",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/a4c69b6560889946.mp3",
+      "slowUrl": "/audio/a4c69b6560889946_slow.mp3",
+      "createdAt": "2026-12-24T09:11:50.831Z"
+    },
+    "elevenlabs:Kore:kukka": {
+      "key": "elevenlabs:Kore:kukka",
+      "text": "kukka",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/88c2e894ddb90459.mp3",
+      "slowUrl": "/audio/88c2e894ddb90459_slow.mp3",
+      "createdAt": "2026-12-24T09:11:51.763Z"
+    },
+    "elevenlabs:Kore:Tervetuloa Suomeen!": {
+      "key": "elevenlabs:Kore:Tervetuloa Suomeen!",
+      "text": "Tervetuloa Suomeen!",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/c2b4e23bf7cea57e.mp3",
+      "slowUrl": "/audio/c2b4e23bf7cea57e_slow.mp3",
+      "createdAt": "2026-12-24T09:11:53.138Z"
+    },
+    "elevenlabs:Kore:Kiitos! Onko tämä hyvä kahvila?": {
+      "key": "elevenlabs:Kore:Kiitos! Onko tämä hyvä kahvila?",
+      "text": "Kiitos! Onko tämä hyvä kahvila?",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/0fd95928fa67fea9.mp3",
+      "slowUrl": "/audio/0fd95928fa67fea9_slow.mp3",
+      "createdAt": "2026-12-24T09:11:54.202Z"
+    },
+    "elevenlabs:Kore:Joo, tämä on todella hyvä.": {
+      "key": "elevenlabs:Kore:Joo, tämä on todella hyvä.",
+      "text": "Joo, tämä on todella hyvä.",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/bce66ec7bca637be.mp3",
+      "slowUrl": "/audio/bce66ec7bca637be_slow.mp3",
+      "createdAt": "2026-12-24T09:12:00.234Z"
+    },
+    "elevenlabs:Kore:Kiitos, hyvää yötä!": {
+      "key": "elevenlabs:Kore:Kiitos, hyvää yötä!",
+      "text": "Kiitos, hyvää yötä!",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/a60d5a82950ceaf5.mp3",
+      "slowUrl": "/audio/a60d5a82950ceaf5_slow.mp3",
+      "createdAt": "2026-12-24T09:12:01.196Z"
+    },
+    "elevenlabs:Kore:Hei!": {
+      "key": "elevenlabs:Kore:Hei!",
+      "text": "Hei!",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/c2e8914c0e968b61.mp3",
+      "slowUrl": "/audio/c2e8914c0e968b61_slow.mp3",
+      "createdAt": "2026-12-24T09:12:06.824Z"
+    },
+    "elevenlabs:Kore:Hyvää huomenta!": {
+      "key": "elevenlabs:Kore:Hyvää huomenta!",
+      "text": "Hyvää huomenta!",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/822451887cd020fd.mp3",
+      "slowUrl": "/audio/822451887cd020fd_slow.mp3",
+      "createdAt": "2026-12-24T09:12:07.709Z"
+    },
+    "elevenlabs:Kore:Mitä kuuluu?": {
+      "key": "elevenlabs:Kore:Mitä kuuluu?",
+      "text": "Mitä kuuluu?",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/5fdf674cac134e4f.mp3",
+      "slowUrl": "/audio/5fdf674cac134e4f_slow.mp3",
+      "createdAt": "2026-12-24T09:12:08.652Z"
+    },
+    "elevenlabs:Kore:Kiitos, hyvää.": {
+      "key": "elevenlabs:Kore:Kiitos, hyvää.",
+      "text": "Kiitos, hyvää.",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/ecc216f1367ad300.mp3",
+      "slowUrl": "/audio/ecc216f1367ad300_slow.mp3",
+      "createdAt": "2026-12-24T09:12:09.427Z"
+    },
+    "elevenlabs:Kore:Anteeksi": {
+      "key": "elevenlabs:Kore:Anteeksi",
+      "text": "Anteeksi",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/b3f2e8c767b03cc6.mp3",
+      "slowUrl": "/audio/b3f2e8c767b03cc6_slow.mp3",
+      "createdAt": "2026-12-24T09:12:10.261Z"
+    },
+    "elevenlabs:Kore:Nähdään!": {
+      "key": "elevenlabs:Kore:Nähdään!",
+      "text": "Nähdään!",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/2c2ce7b1d43e63b3.mp3",
+      "slowUrl": "/audio/2c2ce7b1d43e63b3_slow.mp3",
+      "createdAt": "2026-12-24T09:12:10.999Z"
+    },
+    "elevenlabs:Kore:Huomenta! Mitä kuuluu?": {
+      "key": "elevenlabs:Kore:Huomenta! Mitä kuuluu?",
+      "text": "Huomenta! Mitä kuuluu?",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/89c467d8399f99ae.mp3",
+      "slowUrl": "/audio/89c467d8399f99ae_slow.mp3",
+      "createdAt": "2026-12-24T09:12:12.020Z"
+    },
+    "elevenlabs:Kore:Hyvää huomenta! Kiitos, hyvää. Entä sinulle?": {
+      "key": "elevenlabs:Kore:Hyvää huomenta! Kiitos, hyvää. Entä sinulle?",
+      "text": "Hyvää huomenta! Kiitos, hyvää. Entä sinulle?",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/fc72232ce93da144.mp3",
+      "slowUrl": "/audio/fc72232ce93da144_slow.mp3",
+      "createdAt": "2026-12-24T09:12:13.370Z"
+    },
+    "elevenlabs:Kore:Ihan hyvää, kiitos. Nähdään!": {
+      "key": "elevenlabs:Kore:Ihan hyvää, kiitos. Nähdään!",
+      "text": "Ihan hyvää, kiitos. Nähdään!",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/e955d4f46ff1e311.mp3",
+      "slowUrl": "/audio/e955d4f46ff1e311_slow.mp3",
+      "createdAt": "2026-12-24T09:12:14.412Z"
+    },
+    "elevenlabs:Kore:Hei! Mitä kuuluu?": {
+      "key": "elevenlabs:Kore:Hei! Mitä kuuluu?",
+      "text": "Hei! Mitä kuuluu?",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/f2ba161827756891.mp3",
+      "slowUrl": "/audio/f2ba161827756891_slow.mp3",
+      "createdAt": "2026-12-24T09:12:15.380Z"
+    },
+    "elevenlabs:Kore:Minä olen...": {
+      "key": "elevenlabs:Kore:Minä olen...",
+      "text": "Minä olen...",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/e0e9da6c5defa917.mp3",
+      "slowUrl": "/audio/e0e9da6c5defa917_slow.mp3",
+      "createdAt": "2026-12-24T09:12:16.272Z"
+    },
+    "elevenlabs:Kore:Minun nimeni on...": {
+      "key": "elevenlabs:Kore:Minun nimeni on...",
+      "text": "Minun nimeni on...",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/4127fda0b5865aad.mp3",
+      "slowUrl": "/audio/4127fda0b5865aad_slow.mp3",
+      "createdAt": "2026-12-24T09:12:17.178Z"
+    },
+    "elevenlabs:Kore:Mikä sinun nimesi on?": {
+      "key": "elevenlabs:Kore:Mikä sinun nimesi on?",
+      "text": "Mikä sinun nimesi on?",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/40d7403c1033ea28.mp3",
+      "slowUrl": "/audio/40d7403c1033ea28_slow.mp3",
+      "createdAt": "2026-12-24T09:12:18.151Z"
+    },
+    "elevenlabs:Kore:Hauska tutustua!": {
+      "key": "elevenlabs:Kore:Hauska tutustua!",
+      "text": "Hauska tutustua!",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/7d330c854ddbde78.mp3",
+      "slowUrl": "/audio/7d330c854ddbde78_slow.mp3",
+      "createdAt": "2026-12-24T09:12:18.974Z"
+    },
+    "elevenlabs:Kore:Entä sinä?": {
+      "key": "elevenlabs:Kore:Entä sinä?",
+      "text": "Entä sinä?",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/8584c1a70254b533.mp3",
+      "slowUrl": "/audio/8584c1a70254b533_slow.mp3",
+      "createdAt": "2026-12-24T09:12:19.741Z"
+    },
+    "elevenlabs:Kore:Moi! Minä olen Katri. Mikä sinun nimesi on?": {
+      "key": "elevenlabs:Kore:Moi! Minä olen Katri. Mikä sinun nimesi on?",
+      "text": "Moi! Minä olen Katri. Mikä sinun nimesi on?",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/ce76d4c61e086d91.mp3",
+      "slowUrl": "/audio/ce76d4c61e086d91_slow.mp3",
+      "createdAt": "2026-12-24T09:12:20.951Z"
+    },
+    "elevenlabs:Kore:Hei Katri! Minun nimeni on Maya. Hauska tutustua!": {
+      "key": "elevenlabs:Kore:Hei Katri! Minun nimeni on Maya. Hauska tutustua!",
+      "text": "Hei Katri! Minun nimeni on Maya. Hauska tutustua!",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/1d85ecfab50cf166.mp3",
+      "slowUrl": "/audio/1d85ecfab50cf166_slow.mp3",
+      "createdAt": "2026-12-24T09:12:22.176Z"
+    },
+    "elevenlabs:Kore:Hauska tutustua, Maya! Tervetuloa yliopistolle!": {
+      "key": "elevenlabs:Kore:Hauska tutustua, Maya! Tervetuloa yliopistolle!",
+      "text": "Hauska tutustua, Maya! Tervetuloa yliopistolle!",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/90dddcbcbb2e8af3.mp3",
+      "slowUrl": "/audio/90dddcbcbb2e8af3_slow.mp3",
+      "createdAt": "2026-12-24T09:12:23.414Z"
+    },
+    "elevenlabs:Kore:Hei! Olen opiskelija. Hauska tutustua!": {
+      "key": "elevenlabs:Kore:Hei! Olen opiskelija. Hauska tutustua!",
+      "text": "Hei! Olen opiskelija. Hauska tutustua!",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/9370315ad87f93e1.mp3",
+      "slowUrl": "/audio/9370315ad87f93e1_slow.mp3",
+      "createdAt": "2026-12-24T09:12:24.573Z"
+    },
+    "elevenlabs:Kore:yksi, kaksi, kolme, neljä, viisi": {
+      "key": "elevenlabs:Kore:yksi, kaksi, kolme, neljä, viisi",
+      "text": "yksi, kaksi, kolme, neljä, viisi",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/5e8c279447238962.mp3",
+      "slowUrl": "/audio/5e8c279447238962_slow.mp3",
+      "createdAt": "2026-12-24T09:12:25.669Z"
+    },
+    "elevenlabs:Kore:kuusi, seitsemän, kahdeksan, yhdeksän, kymmenen": {
+      "key": "elevenlabs:Kore:kuusi, seitsemän, kahdeksan, yhdeksän, kymmenen",
+      "text": "kuusi, seitsemän, kahdeksan, yhdeksän, kymmenen",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/db47e90beca9ba3d.mp3",
+      "slowUrl": "/audio/db47e90beca9ba3d_slow.mp3",
+      "createdAt": "2026-12-24T09:12:27.337Z"
+    },
+    "elevenlabs:Kore:Paljonko tämä maksaa?": {
+      "key": "elevenlabs:Kore:Paljonko tämä maksaa?",
+      "text": "Paljonko tämä maksaa?",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/098be4338c217611.mp3",
+      "slowUrl": "/audio/098be4338c217611_slow.mp3",
+      "createdAt": "2026-12-24T09:12:28.157Z"
+    },
+    "elevenlabs:Kore:Se maksaa viisi euroa.": {
+      "key": "elevenlabs:Kore:Se maksaa viisi euroa.",
+      "text": "Se maksaa viisi euroa.",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/4dfdd768ec4c364c.mp3",
+      "slowUrl": "/audio/4dfdd768ec4c364c_slow.mp3",
+      "createdAt": "2026-12-24T09:12:29.074Z"
+    },
+    "elevenlabs:Kore:maanantai, tiistai, keskiviikko": {
+      "key": "elevenlabs:Kore:maanantai, tiistai, keskiviikko",
+      "text": "maanantai, tiistai, keskiviikko",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/0e0791f6e4cec55d.mp3",
+      "slowUrl": "/audio/0e0791f6e4cec55d_slow.mp3",
+      "createdAt": "2026-12-24T09:12:30.107Z"
+    },
+    "elevenlabs:Kore:Hei! Paljonko tämä vihko maksaa?": {
+      "key": "elevenlabs:Kore:Hei! Paljonko tämä vihko maksaa?",
+      "text": "Hei! Paljonko tämä vihko maksaa?",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/97e7f6a9cf43bfaf.mp3",
+      "slowUrl": "/audio/97e7f6a9cf43bfaf_slow.mp3",
+      "createdAt": "2026-12-24T09:12:31.109Z"
+    },
+    "elevenlabs:Kore:Se maksaa neljä euroa.": {
+      "key": "elevenlabs:Kore:Se maksaa neljä euroa.",
+      "text": "Se maksaa neljä euroa.",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/a2d85a8b0c9dee8a.mp3",
+      "slowUrl": "/audio/a2d85a8b0c9dee8a_slow.mp3",
+      "createdAt": "2026-12-24T09:12:32.037Z"
+    },
+    "elevenlabs:Kore:Selvä, kiitos!": {
+      "key": "elevenlabs:Kore:Selvä, kiitos!",
+      "text": "Selvä, kiitos!",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/96a30c9bbd318ff1.mp3",
+      "slowUrl": "/audio/96a30c9bbd318ff1_slow.mp3",
+      "createdAt": "2026-12-24T09:12:32.879Z"
+    },
+    "elevenlabs:Kore:Puhun englantia.": {
+      "key": "elevenlabs:Kore:Puhun englantia.",
+      "text": "Puhun englantia.",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/e0bce217f29420ad.mp3",
+      "slowUrl": "/audio/e0bce217f29420ad_slow.mp3",
+      "createdAt": "2026-12-24T09:12:33.636Z"
+    },
+    "elevenlabs:Kore:Puhun vähän suomea.": {
+      "key": "elevenlabs:Kore:Puhun vähän suomea.",
+      "text": "Puhun vähän suomea.",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/a4bcfe90e5967701.mp3",
+      "slowUrl": "/audio/a4bcfe90e5967701_slow.mp3",
+      "createdAt": "2026-12-24T09:12:34.501Z"
+    },
+    "elevenlabs:Kore:Mistä olet kotoisin?": {
+      "key": "elevenlabs:Kore:Mistä olet kotoisin?",
+      "text": "Mistä olet kotoisin?",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/806c14ed9b58fe7f.mp3",
+      "slowUrl": "/audio/806c14ed9b58fe7f_slow.mp3",
+      "createdAt": "2026-12-24T09:12:35.767Z"
+    },
+    "elevenlabs:Kore:Opiskelen yliopistossa.": {
+      "key": "elevenlabs:Kore:Opiskelen yliopistossa.",
+      "text": "Opiskelen yliopistossa.",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/4026e01fb2c92e1a.mp3",
+      "slowUrl": "/audio/4026e01fb2c92e1a_slow.mp3",
+      "createdAt": "2026-12-24T09:12:36.599Z"
+    },
+    "elevenlabs:Kore:Puhutko englantia?": {
+      "key": "elevenlabs:Kore:Puhutko englantia?",
+      "text": "Puhutko englantia?",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/444d0b7d85833164.mp3",
+      "slowUrl": "/audio/444d0b7d85833164_slow.mp3",
+      "createdAt": "2026-12-24T09:12:37.474Z"
+    },
+    "elevenlabs:Kore:Moi! Mistä olet kotoisin?": {
+      "key": "elevenlabs:Kore:Moi! Mistä olet kotoisin?",
+      "text": "Moi! Mistä olet kotoisin?",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/16d3ef813a3d4f40.mp3",
+      "slowUrl": "/audio/16d3ef813a3d4f40_slow.mp3",
+      "createdAt": "2026-12-24T09:12:38.521Z"
+    },
+    "elevenlabs:Kore:Olen opiskelija. Puhun englantia ja vähän suomea!": {
+      "key": "elevenlabs:Kore:Olen opiskelija. Puhun englantia ja vähän suomea!",
+      "text": "Olen opiskelija. Puhun englantia ja vähän suomea!",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/852bcf54848e9400.mp3",
+      "slowUrl": "/audio/852bcf54848e9400_slow.mp3",
+      "createdAt": "2026-12-24T09:12:39.648Z"
+    },
+    "elevenlabs:Kore:Hienoa! Tervetuloa kurssille.": {
+      "key": "elevenlabs:Kore:Hienoa! Tervetuloa kurssille.",
+      "text": "Hienoa! Tervetuloa kurssille.",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/63011a6f56d24d1b.mp3",
+      "slowUrl": "/audio/63011a6f56d24d1b_slow.mp3",
+      "createdAt": "2026-12-24T09:12:40.599Z"
+    },
+    "elevenlabs:Kore:Saisinko...": {
+      "key": "elevenlabs:Kore:Saisinko...",
+      "text": "Saisinko...",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/2d0fde2bbb4dbfe4.mp3",
+      "slowUrl": "/audio/2d0fde2bbb4dbfe4_slow.mp3",
+      "createdAt": "2026-12-24T09:12:41.369Z"
+    },
+    "elevenlabs:Kore:kahvi / tee": {
+      "key": "elevenlabs:Kore:kahvi / tee",
+      "text": "kahvi / tee",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/6be9ceecde08b927.mp3",
+      "slowUrl": "/audio/6be9ceecde08b927_slow.mp3",
+      "createdAt": "2026-12-24T09:12:42.188Z"
+    },
+    "elevenlabs:Kore:kauramaidolla": {
+      "key": "elevenlabs:Kore:kauramaidolla",
+      "text": "kauramaidolla",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/6020ea64ecc59694.mp3",
+      "slowUrl": "/audio/6020ea64ecc59694_slow.mp3",
+      "createdAt": "2026-12-24T09:12:42.934Z"
+    },
+    "elevenlabs:Kore:korvapuusti": {
+      "key": "elevenlabs:Kore:korvapuusti",
+      "text": "korvapuusti",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/e5431acaca3a72fb.mp3",
+      "slowUrl": "/audio/e5431acaca3a72fb_slow.mp3",
+      "createdAt": "2026-12-24T09:12:43.744Z"
+    },
+    "elevenlabs:Kore:Ei lihaa, kiitos.": {
+      "key": "elevenlabs:Kore:Ei lihaa, kiitos.",
+      "text": "Ei lihaa, kiitos.",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/37495b972f9d44a4.mp3",
+      "slowUrl": "/audio/37495b972f9d44a4_slow.mp3",
+      "createdAt": "2026-12-24T09:12:44.607Z"
+    },
+    "elevenlabs:Kore:Moi! Mitä saisi olla?": {
+      "key": "elevenlabs:Kore:Moi! Mitä saisi olla?",
+      "text": "Moi! Mitä saisi olla?",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/50b10096fd9b4813.mp3",
+      "slowUrl": "/audio/50b10096fd9b4813_slow.mp3",
+      "createdAt": "2026-12-24T09:12:45.513Z"
+    },
+    "elevenlabs:Kore:Hei! Saisinko kahvin kauramaidolla ja yhden korvapuustin?": {
+      "key": "elevenlabs:Kore:Hei! Saisinko kahvin kauramaidolla ja yhden korvapuustin?",
+      "text": "Hei! Saisinko kahvin kauramaidolla ja yhden korvapuustin?",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/934ecec8f98c38a6.mp3",
+      "slowUrl": "/audio/934ecec8f98c38a6_slow.mp3",
+      "createdAt": "2026-12-24T09:12:46.916Z"
+    },
+    "elevenlabs:Kore:Totta kai! Se on kuusi euroa.": {
+      "key": "elevenlabs:Kore:Totta kai! Se on kuusi euroa.",
+      "text": "Totta kai! Se on kuusi euroa.",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/cb27085a844bbe1e.mp3",
+      "slowUrl": "/audio/cb27085a844bbe1e_slow.mp3",
+      "createdAt": "2026-12-24T09:12:47.908Z"
+    },
+    "elevenlabs:Kore:Saisinko kahvin, kiitos.": {
+      "key": "elevenlabs:Kore:Saisinko kahvin, kiitos.",
+      "text": "Saisinko kahvin, kiitos.",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/b2e07e7674abe66e.mp3",
+      "slowUrl": "/audio/b2e07e7674abe66e_slow.mp3",
+      "createdAt": "2026-12-24T09:12:50.321Z"
+    },
+    "elevenlabs:Kore:Missä on...?": {
+      "key": "elevenlabs:Kore:Missä on...?",
+      "text": "Missä on...?",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/b0ddb2a8ae08c92b.mp3",
+      "slowUrl": "/audio/b0ddb2a8ae08c92b_slow.mp3",
+      "createdAt": "2026-12-24T09:12:51.111Z"
+    },
+    "elevenlabs:Kore:Voitko auttaa?": {
+      "key": "elevenlabs:Kore:Voitko auttaa?",
+      "text": "Voitko auttaa?",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/dbf1dc7497c8df82.mp3",
+      "slowUrl": "/audio/dbf1dc7497c8df82_slow.mp3",
+      "createdAt": "2026-12-24T09:12:51.875Z"
+    },
+    "elevenlabs:Kore:Etsin...": {
+      "key": "elevenlabs:Kore:Etsin...",
+      "text": "Etsin...",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/89f4699d20f3b559.mp3",
+      "slowUrl": "/audio/89f4699d20f3b559_slow.mp3",
+      "createdAt": "2026-12-24T09:12:52.607Z"
+    },
+    "elevenlabs:Kore:Kortilla, kiitos.": {
+      "key": "elevenlabs:Kore:Kortilla, kiitos.",
+      "text": "Kortilla, kiitos.",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/7dda967e5118dc0d.mp3",
+      "slowUrl": "/audio/7dda967e5118dc0d_slow.mp3",
+      "createdAt": "2026-12-24T09:12:53.466Z"
+    },
+    "elevenlabs:Kore:Ei kuittia, kiitos.": {
+      "key": "elevenlabs:Kore:Ei kuittia, kiitos.",
+      "text": "Ei kuittia, kiitos.",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/4514c759792e1582.mp3",
+      "slowUrl": "/audio/4514c759792e1582_slow.mp3",
+      "createdAt": "2026-12-24T09:12:54.296Z"
+    },
+    "elevenlabs:Kore:Anteeksi, missä on kahvi?": {
+      "key": "elevenlabs:Kore:Anteeksi, missä on kahvi?",
+      "text": "Anteeksi, missä on kahvi?",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/6a5a3c23da4e050f.mp3",
+      "slowUrl": "/audio/6a5a3c23da4e050f_slow.mp3",
+      "createdAt": "2026-12-24T09:12:55.213Z"
+    },
+    "elevenlabs:Kore:Tuolla oikealla!": {
+      "key": "elevenlabs:Kore:Tuolla oikealla!",
+      "text": "Tuolla oikealla!",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/dce0f14c5a3f8c32.mp3",
+      "slowUrl": "/audio/dce0f14c5a3f8c32_slow.mp3",
+      "createdAt": "2026-12-24T09:12:56.045Z"
+    },
+    "elevenlabs:Kore:Kuitti?": {
+      "key": "elevenlabs:Kore:Kuitti?",
+      "text": "Kuitti?",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/3f40add0aad2271b.mp3",
+      "slowUrl": "/audio/3f40add0aad2271b_slow.mp3",
+      "createdAt": "2026-12-24T09:12:56.827Z"
+    },
+    "elevenlabs:Kore:Kyllä kiitos, ja maksan kortilla.": {
+      "key": "elevenlabs:Kore:Kyllä kiitos, ja maksan kortilla.",
+      "text": "Kyllä kiitos, ja maksan kortilla.",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/d80bdad498adef17.mp3",
+      "slowUrl": "/audio/d80bdad498adef17_slow.mp3",
+      "createdAt": "2026-12-24T09:12:57.755Z"
+    },
+    "elevenlabs:Kore:Anteeksi, voitko auttaa?": {
+      "key": "elevenlabs:Kore:Anteeksi, voitko auttaa?",
+      "text": "Anteeksi, voitko auttaa?",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/beb681debd0fdc91.mp3",
+      "slowUrl": "/audio/beb681debd0fdc91_slow.mp3",
+      "createdAt": "2026-12-24T09:12:58.621Z"
+    },
+    "elevenlabs:Kore:bussi / raitiovaunu / juna": {
+      "key": "elevenlabs:Kore:bussi / raitiovaunu / juna",
+      "text": "bussi / raitiovaunu / juna",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/4e22465b226d37f7.mp3",
+      "slowUrl": "/audio/4e22465b226d37f7_slow.mp3",
+      "createdAt": "2026-12-24T09:12:59.698Z"
+    },
+    "elevenlabs:Kore:pysäkki / asema": {
+      "key": "elevenlabs:Kore:pysäkki / asema",
+      "text": "pysäkki / asema",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/054286b9dae2d0a9.mp3",
+      "slowUrl": "/audio/054286b9dae2d0a9_slow.mp3",
+      "createdAt": "2026-12-24T09:13:00.574Z"
+    },
+    "elevenlabs:Kore:lippu": {
+      "key": "elevenlabs:Kore:lippu",
+      "text": "lippu",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/ea612e54cd6519ec.mp3",
+      "slowUrl": "/audio/ea612e54cd6519ec_slow.mp3",
+      "createdAt": "2026-12-24T09:13:01.307Z"
+    },
+    "elevenlabs:Kore:vasemmalle / oikealle / suoraan": {
+      "key": "elevenlabs:Kore:vasemmalle / oikealle / suoraan",
+      "text": "vasemmalle / oikealle / suoraan",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/1e22fcd0f3273981.mp3",
+      "slowUrl": "/audio/1e22fcd0f3273981_slow.mp3",
+      "createdAt": "2026-12-24T09:13:02.430Z"
+    },
+    "elevenlabs:Kore:keskusta": {
+      "key": "elevenlabs:Kore:keskusta",
+      "text": "keskusta",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/8053c0bce28fc66f.mp3",
+      "slowUrl": "/audio/8053c0bce28fc66f_slow.mp3",
+      "createdAt": "2026-12-24T09:13:03.212Z"
+    },
+    "elevenlabs:Kore:Anteeksi, meneekö tämä raitiovaunu keskustaan?": {
+      "key": "elevenlabs:Kore:Anteeksi, meneekö tämä raitiovaunu keskustaan?",
+      "text": "Anteeksi, meneekö tämä raitiovaunu keskustaan?",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/dd5bd1319703d376.mp3",
+      "slowUrl": "/audio/dd5bd1319703d376_slow.mp3",
+      "createdAt": "2026-12-24T09:13:04.416Z"
+    },
+    "elevenlabs:Kore:Joo, menee! Viisi pysäkkiä.": {
+      "key": "elevenlabs:Kore:Joo, menee! Viisi pysäkkiä.",
+      "text": "Joo, menee! Viisi pysäkkiä.",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/4b2b600500ca312a.mp3",
+      "slowUrl": "/audio/4b2b600500ca312a_slow.mp3",
+      "createdAt": "2026-12-24T09:13:05.422Z"
+    },
+    "elevenlabs:Kore:Kiitos paljon!": {
+      "key": "elevenlabs:Kore:Kiitos paljon!",
+      "text": "Kiitos paljon!",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/a01cf1d82a494a0a.mp3",
+      "slowUrl": "/audio/a01cf1d82a494a0a_slow.mp3",
+      "createdAt": "2026-12-24T09:13:06.214Z"
+    },
+    "elevenlabs:Kore:Missä on lähin pysäkki?": {
+      "key": "elevenlabs:Kore:Missä on lähin pysäkki?",
+      "text": "Missä on lähin pysäkki?",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/9465836a8fbe2803.mp3",
+      "slowUrl": "/audio/9465836a8fbe2803_slow.mp3",
+      "createdAt": "2026-12-24T09:13:07.143Z"
+    },
+    "elevenlabs:Kore:yliopisto / kampus": {
+      "key": "elevenlabs:Kore:yliopisto / kampus",
+      "text": "yliopisto / kampus",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/9b3b6f1254ff87ca.mp3",
+      "slowUrl": "/audio/9b3b6f1254ff87ca_slow.mp3",
+      "createdAt": "2026-12-24T09:13:08.078Z"
+    },
+    "elevenlabs:Kore:luento / luokka": {
+      "key": "elevenlabs:Kore:luento / luokka",
+      "text": "luento / luokka",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/c8f8305c923a658c.mp3",
+      "slowUrl": "/audio/c8f8305c923a658c_slow.mp3",
+      "createdAt": "2026-12-24T09:13:08.959Z"
+    },
+    "elevenlabs:Kore:kirjasto": {
+      "key": "elevenlabs:Kore:kirjasto",
+      "text": "kirjasto",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/b956f2a8d4b75ef7.mp3",
+      "slowUrl": "/audio/b956f2a8d4b75ef7_slow.mp3",
+      "createdAt": "2026-12-24T09:13:10.481Z"
+    },
+    "elevenlabs:Kore:opiskelijakortti": {
+      "key": "elevenlabs:Kore:opiskelijakortti",
+      "text": "opiskelijakortti",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/fccdb08034bc4b08.mp3",
+      "slowUrl": "/audio/fccdb08034bc4b08_slow.mp3",
+      "createdAt": "2026-12-24T09:13:11.402Z"
+    },
+    "elevenlabs:Kore:ryhmätyö": {
+      "key": "elevenlabs:Kore:ryhmätyö",
+      "text": "ryhmätyö",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/aca2f69e2d696a37.mp3",
+      "slowUrl": "/audio/aca2f69e2d696a37_slow.mp3",
+      "createdAt": "2026-12-24T09:13:12.163Z"
+    },
+    "elevenlabs:Kore:Moi! Anteeksi, missä luokka 204 on?": {
+      "key": "elevenlabs:Kore:Moi! Anteeksi, missä luokka 204 on?",
+      "text": "Moi! Anteeksi, missä luokka 204 on?",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/cf309b20070df8cb.mp3",
+      "slowUrl": "/audio/cf309b20070df8cb_slow.mp3",
+      "createdAt": "2026-12-24T09:13:13.328Z"
+    },
+    "elevenlabs:Kore:Se on toisessa kerroksessa, kirjaston vieressä.": {
+      "key": "elevenlabs:Kore:Se on toisessa kerroksessa, kirjaston vieressä.",
+      "text": "Se on toisessa kerroksessa, kirjaston vieressä.",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/a071f619a900adf5.mp3",
+      "slowUrl": "/audio/a071f619a900adf5_slow.mp3",
+      "createdAt": "2026-12-24T09:13:14.557Z"
+    },
+    "elevenlabs:Kore:Kiitos paljon! Nähdään luennolla.": {
+      "key": "elevenlabs:Kore:Kiitos paljon! Nähdään luennolla.",
+      "text": "Kiitos paljon! Nähdään luennolla.",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/46243c3cca0846fa.mp3",
+      "slowUrl": "/audio/46243c3cca0846fa_slow.mp3",
+      "createdAt": "2026-12-24T09:13:15.679Z"
+    },
+    "elevenlabs:Kore:Missä kirjasto on?": {
+      "key": "elevenlabs:Kore:Missä kirjasto on?",
+      "text": "Missä kirjasto on?",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/80707fd64e900dc0.mp3",
+      "slowUrl": "/audio/80707fd64e900dc0_slow.mp3",
+      "createdAt": "2026-12-24T09:13:16.533Z"
+    },
+    "elevenlabs:Kore:asunto / huone": {
+      "key": "elevenlabs:Kore:asunto / huone",
+      "text": "asunto / huone",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/fb7949565ba17264.mp3",
+      "slowUrl": "/audio/fb7949565ba17264_slow.mp3",
+      "createdAt": "2026-12-24T09:13:17.516Z"
+    },
+    "elevenlabs:Kore:kämppäkaveri": {
+      "key": "elevenlabs:Kore:kämppäkaveri",
+      "text": "kämppäkaveri",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/3f3f8d273895ee66.mp3",
+      "slowUrl": "/audio/3f3f8d273895ee66_slow.mp3",
+      "createdAt": "2026-12-24T09:13:18.350Z"
+    },
+    "elevenlabs:Kore:avain": {
+      "key": "elevenlabs:Kore:avain",
+      "text": "avain",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/b24fd1f4173e1337.mp3",
+      "slowUrl": "/audio/b24fd1f4173e1337_slow.mp3",
+      "createdAt": "2026-12-24T09:13:19.153Z"
+    },
+    "elevenlabs:Kore:keittiö / kylpyhuone": {
+      "key": "elevenlabs:Kore:keittiö / kylpyhuone",
+      "text": "keittiö / kylpyhuone",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/982c1c261354abb6.mp3",
+      "slowUrl": "/audio/982c1c261354abb6_slow.mp3",
+      "createdAt": "2026-12-24T09:13:20.053Z"
+    },
+    "elevenlabs:Kore:pyykkitupa": {
+      "key": "elevenlabs:Kore:pyykkitupa",
+      "text": "pyykkitupa",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/e6d471f03385bf41.mp3",
+      "slowUrl": "/audio/e6d471f03385bf41_slow.mp3",
+      "createdAt": "2026-12-24T09:13:20.791Z"
+    },
+    "elevenlabs:Kore:Moi! Minä olen uusi kämppäkaveri. Onko keittiö nyt vapaa?": {
+      "key": "elevenlabs:Kore:Moi! Minä olen uusi kämppäkaveri. Onko keittiö nyt vapaa?",
+      "text": "Moi! Minä olen uusi kämppäkaveri. Onko keittiö nyt vapaa?",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/831f6cf31bbc10fa.mp3",
+      "slowUrl": "/audio/831f6cf31bbc10fa_slow.mp3",
+      "createdAt": "2026-12-24T09:13:22.105Z"
+    },
+    "elevenlabs:Kore:Hei, tervetuloa! Joo, keittiö on vapaa. Tässä on sinun kaappisi.": {
+      "key": "elevenlabs:Kore:Hei, tervetuloa! Joo, keittiö on vapaa. Tässä on sinun kaappisi.",
+      "text": "Hei, tervetuloa! Joo, keittiö on vapaa. Tässä on sinun kaappisi.",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/d56fa2e699da48c3.mp3",
+      "slowUrl": "/audio/d56fa2e699da48c3_slow.mp3",
+      "createdAt": "2026-12-24T09:13:23.682Z"
+    },
+    "elevenlabs:Kore:Missä keittiö on?": {
+      "key": "elevenlabs:Kore:Missä keittiö on?",
+      "text": "Missä keittiö on?",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/7356e78a8209f901.mp3",
+      "slowUrl": "/audio/7356e78a8209f901_slow.mp3",
+      "createdAt": "2026-12-24T09:13:24.575Z"
+    },
+    "elevenlabs:Kore:Tarvitsen...": {
+      "key": "elevenlabs:Kore:Tarvitsen...",
+      "text": "Tarvitsen...",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/4cd296c8ba3f3f83.mp3",
+      "slowUrl": "/audio/4cd296c8ba3f3f83_slow.mp3",
+      "createdAt": "2026-12-24T09:13:25.296Z"
+    },
+    "elevenlabs:Kore:apteekki": {
+      "key": "elevenlabs:Kore:apteekki",
+      "text": "apteekki",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/5e61d83f4affbc4f.mp3",
+      "slowUrl": "/audio/5e61d83f4affbc4f_slow.mp3",
+      "createdAt": "2026-12-24T09:13:26.061Z"
+    },
+    "elevenlabs:Kore:Minulla on aika.": {
+      "key": "elevenlabs:Kore:Minulla on aika.",
+      "text": "Minulla on aika.",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/27d222bf49e98ac3.mp3",
+      "slowUrl": "/audio/27d222bf49e98ac3_slow.mp3",
+      "createdAt": "2026-12-24T09:13:26.843Z"
+    },
+    "elevenlabs:Kore:En voi hyvin.": {
+      "key": "elevenlabs:Kore:En voi hyvin.",
+      "text": "En voi hyvin.",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/b10cfdd676f47f4a.mp3",
+      "slowUrl": "/audio/b10cfdd676f47f4a_slow.mp3",
+      "createdAt": "2026-12-24T09:13:27.690Z"
+    },
+    "elevenlabs:Kore:Onko tämä auki?": {
+      "key": "elevenlabs:Kore:Onko tämä auki?",
+      "text": "Onko tämä auki?",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/678a1bf391d4d51b.mp3",
+      "slowUrl": "/audio/678a1bf391d4d51b_slow.mp3",
+      "createdAt": "2026-12-24T09:13:28.477Z"
+    },
+    "elevenlabs:Kore:Hei! Minulla on aika kello kaksi. Nimeni on Maya.": {
+      "key": "elevenlabs:Kore:Hei! Minulla on aika kello kaksi. Nimeni on Maya.",
+      "text": "Hei! Minulla on aika kello kaksi. Nimeni on Maya.",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/b2a68072c20e6b56.mp3",
+      "slowUrl": "/audio/b2a68072c20e6b56_slow.mp3",
+      "createdAt": "2026-12-24T09:13:29.826Z"
+    },
+    "elevenlabs:Kore:Kiitos, Maya! Voit istua ja odottaa hetken.": {
+      "key": "elevenlabs:Kore:Kiitos, Maya! Voit istua ja odottaa hetken.",
+      "text": "Kiitos, Maya! Voit istua ja odottaa hetken.",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/309f6fb6e8fcaacb.mp3",
+      "slowUrl": "/audio/309f6fb6e8fcaacb_slow.mp3",
+      "createdAt": "2026-12-24T09:13:31.066Z"
+    },
+    "elevenlabs:Kore:Minulla on aika kello kaksi.": {
+      "key": "elevenlabs:Kore:Minulla on aika kello kaksi.",
+      "text": "Minulla on aika kello kaksi.",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/ccba6531f20afbc0.mp3",
+      "slowUrl": "/audio/ccba6531f20afbc0_slow.mp3",
+      "createdAt": "2026-12-24T09:13:31.985Z"
+    },
+    "elevenlabs:Kore:En ymmärrä.": {
+      "key": "elevenlabs:Kore:En ymmärrä.",
+      "text": "En ymmärrä.",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/0fb14bd6d73c1c3c.mp3",
+      "slowUrl": "/audio/0fb14bd6d73c1c3c_slow.mp3",
+      "createdAt": "2026-12-24T09:13:32.754Z"
+    },
+    "elevenlabs:Kore:Voitko toistaa?": {
+      "key": "elevenlabs:Kore:Voitko toistaa?",
+      "text": "Voitko toistaa?",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/d6884996f1021484.mp3",
+      "slowUrl": "/audio/d6884996f1021484_slow.mp3",
+      "createdAt": "2026-12-24T09:13:33.639Z"
+    },
+    "elevenlabs:Kore:Voitko puhua hitaammin?": {
+      "key": "elevenlabs:Kore:Voitko puhua hitaammin?",
+      "text": "Voitko puhua hitaammin?",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/d3b00be754fedc2d.mp3",
+      "slowUrl": "/audio/d3b00be754fedc2d_slow.mp3",
+      "createdAt": "2026-12-24T09:13:34.990Z"
+    },
+    "elevenlabs:Kore:Mitä tämä tarkoittaa?": {
+      "key": "elevenlabs:Kore:Mitä tämä tarkoittaa?",
+      "text": "Mitä tämä tarkoittaa?",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/96bbdeeb28a5254c.mp3",
+      "slowUrl": "/audio/96bbdeeb28a5254c_slow.mp3",
+      "createdAt": "2026-12-24T09:13:35.990Z"
+    },
+    "elevenlabs:Kore:En tiedä.": {
+      "key": "elevenlabs:Kore:En tiedä.",
+      "text": "En tiedä.",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/d15de17b8341a7d3.mp3",
+      "slowUrl": "/audio/d15de17b8341a7d3_slow.mp3",
+      "createdAt": "2026-12-24T09:13:36.795Z"
+    },
+    "elevenlabs:Kore:Tarvitsetko opiskelijakortin myös kirjastoon?": {
+      "key": "elevenlabs:Kore:Tarvitsetko opiskelijakortin myös kirjastoon?",
+      "text": "Tarvitsetko opiskelijakortin myös kirjastoon?",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/36bb2887e7d7b1fb.mp3",
+      "slowUrl": "/audio/36bb2887e7d7b1fb_slow.mp3",
+      "createdAt": "2026-12-24T09:13:37.990Z"
+    },
+    "elevenlabs:Kore:Anteeksi, en ymmärrä. Voitko puhua hitaammin?": {
+      "key": "elevenlabs:Kore:Anteeksi, en ymmärrä. Voitko puhua hitaammin?",
+      "text": "Anteeksi, en ymmärrä. Voitko puhua hitaammin?",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/55129d4419cc6739.mp3",
+      "slowUrl": "/audio/55129d4419cc6739_slow.mp3",
+      "createdAt": "2026-12-24T09:13:39.346Z"
+    },
+    "elevenlabs:Kore:Totta kai! Tarvitsetko kortin?": {
+      "key": "elevenlabs:Kore:Totta kai! Tarvitsetko kortin?",
+      "text": "Totta kai! Tarvitsetko kortin?",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/dca19bbaf03e563c.mp3",
+      "slowUrl": "/audio/dca19bbaf03e563c_slow.mp3",
+      "createdAt": "2026-12-24T09:13:40.527Z"
+    },
+    "elevenlabs:Kore:Ah, kiitos! Kyllä, tarvitsen.": {
+      "key": "elevenlabs:Kore:Ah, kiitos! Kyllä, tarvitsen.",
+      "text": "Ah, kiitos! Kyllä, tarvitsen.",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/2d6eeeec6280be72.mp3",
+      "slowUrl": "/audio/2d6eeeec6280be72_slow.mp3",
+      "createdAt": "2026-12-24T09:13:41.549Z"
+    },
+    "elevenlabs:Kore:Anteeksi, voitko puhua hitaammin?": {
+      "key": "elevenlabs:Kore:Anteeksi, voitko puhua hitaammin?",
+      "text": "Anteeksi, voitko puhua hitaammin?",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/8d96d17e02d9eadc.mp3",
+      "slowUrl": "/audio/8d96d17e02d9eadc_slow.mp3",
+      "createdAt": "2026-12-24T09:13:42.615Z"
+    },
+    "elevenlabs:Kore:Olen uusi opiskelija.": {
+      "key": "elevenlabs:Kore:Olen uusi opiskelija.",
+      "text": "Olen uusi opiskelija.",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/042512f06d689663.mp3",
+      "slowUrl": "/audio/042512f06d689663_slow.mp3",
+      "createdAt": "2026-12-24T09:13:43.567Z"
+    },
+    "elevenlabs:Kore:Kiitos avusta!": {
+      "key": "elevenlabs:Kore:Kiitos avusta!",
+      "text": "Kiitos avusta!",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/c2ccb8673605b814.mp3",
+      "slowUrl": "/audio/c2ccb8673605b814_slow.mp3",
+      "createdAt": "2026-12-24T09:13:44.369Z"
+    },
+    "elevenlabs:Kore:Hyvää päivää! / Hyvää viikonloppua!": {
+      "key": "elevenlabs:Kore:Hyvää päivää! / Hyvää viikonloppua!",
+      "text": "Hyvää päivää! / Hyvää viikonloppua!",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/d23c81462457525e.mp3",
+      "slowUrl": "/audio/d23c81462457525e_slow.mp3",
+      "createdAt": "2026-12-24T09:13:45.495Z"
+    },
+    "elevenlabs:Kore:Moi! Anteeksi, olen uusi opiskelija. Missä kirjasto on?": {
+      "key": "elevenlabs:Kore:Moi! Anteeksi, olen uusi opiskelija. Missä kirjasto on?",
+      "text": "Moi! Anteeksi, olen uusi opiskelija. Missä kirjasto on?",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/368524f0d165d70b.mp3",
+      "slowUrl": "/audio/368524f0d165d70b_slow.mp3",
+      "createdAt": "2026-12-24T09:13:46.844Z"
+    },
+    "elevenlabs:Kore:Hei! Tervetuloa! Mene suoraan ja käänny vasemmalle.": {
+      "key": "elevenlabs:Kore:Hei! Tervetuloa! Mene suoraan ja käänny vasemmalle.",
+      "text": "Hei! Tervetuloa! Mene suoraan ja käänny vasemmalle.",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/6121e48005090941.mp3",
+      "slowUrl": "/audio/6121e48005090941_slow.mp3",
+      "createdAt": "2026-12-24T09:13:48.186Z"
+    },
+    "elevenlabs:Kore:Kiitos avusta! Hyvää päivää!": {
+      "key": "elevenlabs:Kore:Kiitos avusta! Hyvää päivää!",
+      "text": "Kiitos avusta! Hyvää päivää!",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/16ec401ee22d8531.mp3",
+      "slowUrl": "/audio/16ec401ee22d8531_slow.mp3",
+      "createdAt": "2026-12-24T09:13:49.074Z"
+    },
+    "elevenlabs:Kore:Hei! Olen uusi opiskelija. Puhun vähän suomea.": {
+      "key": "elevenlabs:Kore:Hei! Olen uusi opiskelija. Puhun vähän suomea.",
+      "text": "Hei! Olen uusi opiskelija. Puhun vähän suomea.",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/33ed24e2c974d996.mp3",
+      "slowUrl": "/audio/33ed24e2c974d996_slow.mp3",
+      "createdAt": "2026-12-24T09:13:50.323Z"
+    },
+    "elevenlabs:Kore:kyllä / joo": {
+      "key": "elevenlabs:Kore:kyllä / joo",
+      "text": "kyllä / joo",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/02d6e87b797e93b5.mp3",
+      "slowUrl": "/audio/02d6e87b797e93b5_slow.mp3",
+      "createdAt": "2026-12-24T09:13:51.212Z"
+    },
+    "elevenlabs:Kore:ei": {
+      "key": "elevenlabs:Kore:ei",
+      "text": "ei",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/5ba9021cb2cfbd24.mp3",
+      "slowUrl": "/audio/5ba9021cb2cfbd24_slow.mp3",
+      "createdAt": "2026-12-24T09:13:51.959Z"
+    },
+    "elevenlabs:Kore:vessa": {
+      "key": "elevenlabs:Kore:vessa",
+      "text": "vessa",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/75f35869764d3319.mp3",
+      "slowUrl": "/audio/75f35869764d3319_slow.mp3",
+      "createdAt": "2026-12-24T09:13:52.763Z"
+    },
+    "elevenlabs:Kore:ruokala": {
+      "key": "elevenlabs:Kore:ruokala",
+      "text": "ruokala",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/2dff79b9ed25883f.mp3",
+      "slowUrl": "/audio/2dff79b9ed25883f_slow.mp3",
+      "createdAt": "2026-12-24T09:13:53.519Z"
+    },
+    "elevenlabs:Kore:tänään / huomenna": {
+      "key": "elevenlabs:Kore:tänään / huomenna",
+      "text": "tänään / huomenna",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/cbbfc0081b2e5998.mp3",
+      "slowUrl": "/audio/cbbfc0081b2e5998_slow.mp3",
+      "createdAt": "2026-12-24T09:13:54.403Z"
+    },
+    "elevenlabs:Kore:sisään / ulos": {
+      "key": "elevenlabs:Kore:sisään / ulos",
+      "text": "sisään / ulos",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/b392d966814e6e06.mp3",
+      "slowUrl": "/audio/b392d966814e6e06_slow.mp3",
+      "createdAt": "2026-12-24T09:13:55.266Z"
+    },
+    "elevenlabs:Kore:lämmin / kylmä": {
+      "key": "elevenlabs:Kore:lämmin / kylmä",
+      "text": "lämmin / kylmä",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/a205227a5c474c77.mp3",
+      "slowUrl": "/audio/a205227a5c474c77_slow.mp3",
+      "createdAt": "2026-12-24T09:13:56.155Z"
+    },
+    "elevenlabs:Kore:Moi! Ihan hyvää, kiitos.": {
+      "key": "elevenlabs:Kore:Moi! Ihan hyvää, kiitos.",
+      "text": "Moi! Ihan hyvää, kiitos.",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/e0bc826cc6e93588.mp3",
+      "slowUrl": "/audio/e0bc826cc6e93588_slow.mp3",
+      "createdAt": "2026-12-24T09:13:57.067Z"
+    },
+    "elevenlabs:Kore:Kiitos, ihan hyvää! Onko tämä oikea luokka?": {
+      "key": "elevenlabs:Kore:Kiitos, ihan hyvää! Onko tämä oikea luokka?",
+      "text": "Kiitos, ihan hyvää! Onko tämä oikea luokka?",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/d4b9b5ddc392680a.mp3",
+      "slowUrl": "/audio/d4b9b5ddc392680a_slow.mp3",
+      "createdAt": "2026-12-24T09:13:58.055Z"
+    },
+    "elevenlabs:Kore:Kyllä, tämä on oikea luokka!": {
+      "key": "elevenlabs:Kore:Kyllä, tämä on oikea luokka!",
+      "text": "Kyllä, tämä on oikea luokka!",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/cf3ab2bba99255ec.mp3",
+      "slowUrl": "/audio/cf3ab2bba99255ec_slow.mp3",
+      "createdAt": "2026-12-24T09:13:58.971Z"
+    },
+    "elevenlabs:Kore:Anteeksi, en tiedä vielä.": {
+      "key": "elevenlabs:Kore:Anteeksi, en tiedä vielä.",
+      "text": "Anteeksi, en tiedä vielä.",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/7665f0612faa1d3d.mp3",
+      "slowUrl": "/audio/7665f0612faa1d3d_slow.mp3",
+      "createdAt": "2026-12-24T09:13:59.834Z"
+    },
+    "elevenlabs:Kore:Hei! Minä olen Emilia. Mikä sinun nimesi on?": {
+      "key": "elevenlabs:Kore:Hei! Minä olen Emilia. Mikä sinun nimesi on?",
+      "text": "Hei! Minä olen Emilia. Mikä sinun nimesi on?",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/701b7b6c3b8fb342.mp3",
+      "slowUrl": "/audio/701b7b6c3b8fb342_slow.mp3",
+      "createdAt": "2026-12-24T09:14:00.969Z"
+    },
+    "elevenlabs:Kore:Hei Emilia! Minun nimeni on Sara. Hauska tutustua!": {
+      "key": "elevenlabs:Kore:Hei Emilia! Minun nimeni on Sara. Hauska tutustua!",
+      "text": "Hei Emilia! Minun nimeni on Sara. Hauska tutustua!",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/158e86a67f11899d.mp3",
+      "slowUrl": "/audio/158e86a67f11899d_slow.mp3",
+      "createdAt": "2026-12-24T09:14:02.208Z"
+    },
+    "elevenlabs:Kore:Moi! Olen uusi opiskelija. Hauska tutustua!": {
+      "key": "elevenlabs:Kore:Moi! Olen uusi opiskelija. Hauska tutustua!",
+      "text": "Moi! Olen uusi opiskelija. Hauska tutustua!",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/65127f6cee789989.mp3",
+      "slowUrl": "/audio/65127f6cee789989_slow.mp3",
+      "createdAt": "2026-12-24T09:14:03.437Z"
+    },
+    "elevenlabs:Kore:Hauska tutustua! Puhutko suomea tai englantia?": {
+      "key": "elevenlabs:Kore:Hauska tutustua! Puhutko suomea tai englantia?",
+      "text": "Hauska tutustua! Puhutko suomea tai englantia?",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/c93854fbc68e7849.mp3",
+      "slowUrl": "/audio/c93854fbc68e7849_slow.mp3",
+      "createdAt": "2026-12-24T09:14:04.628Z"
+    },
+    "elevenlabs:Kore:Puhun englantia ja vähän suomea!": {
+      "key": "elevenlabs:Kore:Puhun englantia ja vähän suomea!",
+      "text": "Puhun englantia ja vähän suomea!",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/bdc06ece330f6e18.mp3",
+      "slowUrl": "/audio/bdc06ece330f6e18_slow.mp3",
+      "createdAt": "2026-12-24T09:14:05.665Z"
+    },
+    "elevenlabs:Kore:Opiskelen suomea nyt!": {
+      "key": "elevenlabs:Kore:Opiskelen suomea nyt!",
+      "text": "Opiskelen suomea nyt!",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/639115f0624f3330.mp3",
+      "slowUrl": "/audio/639115f0624f3330_slow.mp3",
+      "createdAt": "2026-12-24T09:14:06.534Z"
+    },
+    "elevenlabs:Kore:Hei! Saisinko kahvin kauramaidolla, kiitos.": {
+      "key": "elevenlabs:Kore:Hei! Saisinko kahvin kauramaidolla, kiitos.",
+      "text": "Hei! Saisinko kahvin kauramaidolla, kiitos.",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/2270f5fe54f78dc0.mp3",
+      "slowUrl": "/audio/2270f5fe54f78dc0_slow.mp3",
+      "createdAt": "2026-12-24T09:14:07.720Z"
+    },
+    "elevenlabs:Kore:Yksi tee ja yksi korvapuusti, kiitos.": {
+      "key": "elevenlabs:Kore:Yksi tee ja yksi korvapuusti, kiitos.",
+      "text": "Yksi tee ja yksi korvapuusti, kiitos.",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/71dc418ea8389552.mp3",
+      "slowUrl": "/audio/71dc418ea8389552_slow.mp3",
+      "createdAt": "2026-12-24T09:14:08.866Z"
+    },
+    "elevenlabs:Kore:Totta kai! Se on viisi euroa. Kuitti?": {
+      "key": "elevenlabs:Kore:Totta kai! Se on viisi euroa. Kuitti?",
+      "text": "Totta kai! Se on viisi euroa. Kuitti?",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/a16d79ed608786a4.mp3",
+      "slowUrl": "/audio/a16d79ed608786a4_slow.mp3",
+      "createdAt": "2026-12-24T09:14:10.118Z"
+    },
+    "elevenlabs:Kore:Ei kuittia, kiitos!": {
+      "key": "elevenlabs:Kore:Ei kuittia, kiitos!",
+      "text": "Ei kuittia, kiitos!",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/55f9465fec28585d.mp3",
+      "slowUrl": "/audio/55f9465fec28585d_slow.mp3",
+      "createdAt": "2026-12-24T09:14:11.009Z"
+    },
+    "elevenlabs:Kore:Kyllä, kiitos! Maksan kortilla.": {
+      "key": "elevenlabs:Kore:Kyllä, kiitos! Maksan kortilla.",
+      "text": "Kyllä, kiitos! Maksan kortilla.",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/8d94c582c96e3d85.mp3",
+      "slowUrl": "/audio/8d94c582c96e3d85_slow.mp3",
+      "createdAt": "2026-12-24T09:14:11.980Z"
+    },
+    "elevenlabs:Kore:Voinko auttaa?": {
+      "key": "elevenlabs:Kore:Voinko auttaa?",
+      "text": "Voinko auttaa?",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/fe6472e662eee471.mp3",
+      "slowUrl": "/audio/fe6472e662eee471_slow.mp3",
+      "createdAt": "2026-12-24T09:14:12.816Z"
+    },
+    "elevenlabs:Kore:Hei! Voinko auttaa?": {
+      "key": "elevenlabs:Kore:Hei! Voinko auttaa?",
+      "text": "Hei! Voinko auttaa?",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/7edf45cf7ae2aba2.mp3",
+      "slowUrl": "/audio/7edf45cf7ae2aba2_slow.mp3",
+      "createdAt": "2026-12-24T09:14:13.728Z"
+    },
+    "elevenlabs:Kore:Anteeksi, paljonko tämä maksaa?": {
+      "key": "elevenlabs:Kore:Anteeksi, paljonko tämä maksaa?",
+      "text": "Anteeksi, paljonko tämä maksaa?",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/1568307f8fbfd8e3.mp3",
+      "slowUrl": "/audio/1568307f8fbfd8e3_slow.mp3",
+      "createdAt": "2026-12-24T09:14:14.667Z"
+    },
+    "elevenlabs:Kore:Hei, etsin talvitakkia. Paljonko tämä on?": {
+      "key": "elevenlabs:Kore:Hei, etsin talvitakkia. Paljonko tämä on?",
+      "text": "Hei, etsin talvitakkia. Paljonko tämä on?",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/faa59f9f984ff0fe.mp3",
+      "slowUrl": "/audio/faa59f9f984ff0fe_slow.mp3",
+      "createdAt": "2026-12-24T09:14:15.829Z"
+    },
+    "elevenlabs:Kore:Se maksaa kymmenen euroa.": {
+      "key": "elevenlabs:Kore:Se maksaa kymmenen euroa.",
+      "text": "Se maksaa kymmenen euroa.",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/ea59167648746dae.mp3",
+      "slowUrl": "/audio/ea59167648746dae_slow.mp3",
+      "createdAt": "2026-12-24T09:14:16.916Z"
+    },
+    "elevenlabs:Kore:Selvä, kiitos! Otan tämän.": {
+      "key": "elevenlabs:Kore:Selvä, kiitos! Otan tämän.",
+      "text": "Selvä, kiitos! Otan tämän.",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/c88e553141b7b92a.mp3",
+      "slowUrl": "/audio/c88e553141b7b92a_slow.mp3",
+      "createdAt": "2026-12-24T09:14:17.863Z"
+    },
+    "elevenlabs:Kore:Kiitos tiedosta, hyvää päivää!": {
+      "key": "elevenlabs:Kore:Kiitos tiedosta, hyvää päivää!",
+      "text": "Kiitos tiedosta, hyvää päivää!",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/39324b0d18ea705d.mp3",
+      "slowUrl": "/audio/39324b0d18ea705d_slow.mp3",
+      "createdAt": "2026-12-24T09:14:18.799Z"
+    },
+    "elevenlabs:Kore:Täällä henkilökunta—ole hyvä!": {
+      "key": "elevenlabs:Kore:Täällä henkilökunta—ole hyvä!",
+      "text": "Täällä henkilökunta—ole hyvä!",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/1c918b02298fc928.mp3",
+      "slowUrl": "/audio/1c918b02298fc928_slow.mp3",
+      "createdAt": "2026-12-24T09:14:19.826Z"
+    },
+    "elevenlabs:Kore:Hei! Miten voin auttaa?": {
+      "key": "elevenlabs:Kore:Hei! Miten voin auttaa?",
+      "text": "Hei! Miten voin auttaa?",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/0a2bac57dd8e3181.mp3",
+      "slowUrl": "/audio/0a2bac57dd8e3181_slow.mp3",
+      "createdAt": "2026-12-24T09:14:20.766Z"
+    },
+    "elevenlabs:Kore:Anteeksi, missä on maito?": {
+      "key": "elevenlabs:Kore:Anteeksi, missä on maito?",
+      "text": "Anteeksi, missä on maito?",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/03e473a476ce865e.mp3",
+      "slowUrl": "/audio/03e473a476ce865e_slow.mp3",
+      "createdAt": "2026-12-24T09:14:21.695Z"
+    },
+    "elevenlabs:Kore:Hei! Missä on lähin apteekki?": {
+      "key": "elevenlabs:Kore:Hei! Missä on lähin apteekki?",
+      "text": "Hei! Missä on lähin apteekki?",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/eba5ea2be930fbba.mp3",
+      "slowUrl": "/audio/eba5ea2be930fbba_slow.mp3",
+      "createdAt": "2026-12-24T09:14:22.636Z"
+    },
+    "elevenlabs:Kore:Mene suoraan eteenpäin, se on oikealla.": {
+      "key": "elevenlabs:Kore:Mene suoraan eteenpäin, se on oikealla.",
+      "text": "Mene suoraan eteenpäin, se on oikealla.",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/c109be4b565c93ea.mp3",
+      "slowUrl": "/audio/c109be4b565c93ea_slow.mp3",
+      "createdAt": "2026-12-24T09:14:23.660Z"
+    },
+    "elevenlabs:Kore:Kiitos paljon avusta!": {
+      "key": "elevenlabs:Kore:Kiitos paljon avusta!",
+      "text": "Kiitos paljon avusta!",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/1db97e8fa9645800.mp3",
+      "slowUrl": "/audio/1db97e8fa9645800_slow.mp3",
+      "createdAt": "2026-12-24T09:14:24.534Z"
+    },
+    "elevenlabs:Kore:Raitiovaunu 7 saapuu pysäkille.": {
+      "key": "elevenlabs:Kore:Raitiovaunu 7 saapuu pysäkille.",
+      "text": "Raitiovaunu 7 saapuu pysäkille.",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/632a81d80f41780e.mp3",
+      "slowUrl": "/audio/632a81d80f41780e_slow.mp3",
+      "createdAt": "2026-12-24T09:14:25.556Z"
+    },
+    "elevenlabs:Kore:Moi! Odottatko raitiovaunua?": {
+      "key": "elevenlabs:Kore:Moi! Odottatko raitiovaunua?",
+      "text": "Moi! Odottatko raitiovaunua?",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/2b5b6c44739252cc.mp3",
+      "slowUrl": "/audio/2b5b6c44739252cc_slow.mp3",
+      "createdAt": "2026-12-24T09:14:26.515Z"
+    },
+    "elevenlabs:Kore:Kyllä! Anteeksi, meneekö tämä keskustaan?": {
+      "key": "elevenlabs:Kore:Kyllä! Anteeksi, meneekö tämä keskustaan?",
+      "text": "Kyllä! Anteeksi, meneekö tämä keskustaan?",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/a3c50db5b4349d5f.mp3",
+      "slowUrl": "/audio/a3c50db5b4349d5f_slow.mp3",
+      "createdAt": "2026-12-24T09:14:27.585Z"
+    },
+    "elevenlabs:Kore:Joo. Missä voin ostaa lipun?": {
+      "key": "elevenlabs:Kore:Joo. Missä voin ostaa lipun?",
+      "text": "Joo. Missä voin ostaa lipun?",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/9a75f631df96e60f.mp3",
+      "slowUrl": "/audio/9a75f631df96e60f_slow.mp3",
+      "createdAt": "2026-12-24T09:14:28.612Z"
+    },
+    "elevenlabs:Kore:Joo, menee keskustaan! Lipun voi ostaa sovelluksella tai kortilla.": {
+      "key": "elevenlabs:Kore:Joo, menee keskustaan! Lipun voi ostaa sovelluksella tai kortilla.",
+      "text": "Joo, menee keskustaan! Lipun voi ostaa sovelluksella tai kortilla.",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/7a0aa2af68458466.mp3",
+      "slowUrl": "/audio/7a0aa2af68458466_slow.mp3",
+      "createdAt": "2026-12-24T09:14:30.077Z"
+    },
+    "elevenlabs:Kore:Selvä, minulla on jo lippu puhelimessa. Kiitos!": {
+      "key": "elevenlabs:Kore:Selvä, minulla on jo lippu puhelimessa. Kiitos!",
+      "text": "Selvä, minulla on jo lippu puhelimessa. Kiitos!",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/738209f94904edc1.mp3",
+      "slowUrl": "/audio/738209f94904edc1_slow.mp3",
+      "createdAt": "2026-12-24T09:14:31.376Z"
+    },
+    "elevenlabs:Kore:Hei! Tervetuloa yliopistolle. Kuinka voin auttaa?": {
+      "key": "elevenlabs:Kore:Hei! Tervetuloa yliopistolle. Kuinka voin auttaa?",
+      "text": "Hei! Tervetuloa yliopistolle. Kuinka voin auttaa?",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/5d63ad9445860268.mp3",
+      "slowUrl": "/audio/5d63ad9445860268_slow.mp3",
+      "createdAt": "2026-12-24T09:14:32.605Z"
+    },
+    "elevenlabs:Kore:Hei! Olen uusi opiskelija. Missä kirjasto on?": {
+      "key": "elevenlabs:Kore:Hei! Olen uusi opiskelija. Missä kirjasto on?",
+      "text": "Hei! Olen uusi opiskelija. Missä kirjasto on?",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/63da21898d918a0a.mp3",
+      "slowUrl": "/audio/63da21898d918a0a_slow.mp3",
+      "createdAt": "2026-12-24T09:14:33.822Z"
+    },
+    "elevenlabs:Kore:Anteeksi, puhun vähän suomea. Missä on infopiste?": {
+      "key": "elevenlabs:Kore:Anteeksi, puhun vähän suomea. Missä on infopiste?",
+      "text": "Anteeksi, puhun vähän suomea. Missä on infopiste?",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/869f729f70a62b18.mp3",
+      "slowUrl": "/audio/869f729f70a62b18_slow.mp3",
+      "createdAt": "2026-12-24T09:14:35.013Z"
+    },
+    "elevenlabs:Kore:Kirjasto on pääaulasta vasemmalle, toisessa kerroksessa.": {
+      "key": "elevenlabs:Kore:Kirjasto on pääaulasta vasemmalle, toisessa kerroksessa.",
+      "text": "Kirjasto on pääaulasta vasemmalle, toisessa kerroksessa.",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/eae4d4bd87b8b4e3.mp3",
+      "slowUrl": "/audio/eae4d4bd87b8b4e3_slow.mp3",
+      "createdAt": "2026-12-24T09:14:36.301Z"
+    },
+    "elevenlabs:Kore:Anteeksi, voitko toistaa hitaammin?": {
+      "key": "elevenlabs:Kore:Anteeksi, voitko toistaa hitaammin?",
+      "text": "Anteeksi, voitko toistaa hitaammin?",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/5eba1ccc64bcaf38.mp3",
+      "slowUrl": "/audio/5eba1ccc64bcaf38_slow.mp3",
+      "createdAt": "2026-12-24T09:14:37.322Z"
+    },
+    "elevenlabs:Kore:Pääaulasta vasemmalle—selvä! Kiitos avusta!": {
+      "key": "elevenlabs:Kore:Pääaulasta vasemmalle—selvä! Kiitos avusta!",
+      "text": "Pääaulasta vasemmalle—selvä! Kiitos avusta!",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/29b25122c643ab58.mp3",
+      "slowUrl": "/audio/29b25122c643ab58_slow.mp3",
+      "createdAt": "2026-12-24T09:14:38.581Z"
+    },
+    "elevenlabs:Kore:Moi! Sinä taidat olla uusi kämppäkaveri?": {
+      "key": "elevenlabs:Kore:Moi! Sinä taidat olla uusi kämppäkaveri?",
+      "text": "Moi! Sinä taidat olla uusi kämppäkaveri?",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/b2365510edf889f5.mp3",
+      "slowUrl": "/audio/b2365510edf889f5_slow.mp3",
+      "createdAt": "2026-12-24T09:14:39.688Z"
+    },
+    "elevenlabs:Kore:Joo, hei! Minun nimeni on Sara. Hauska tutustua!": {
+      "key": "elevenlabs:Kore:Joo, hei! Minun nimeni on Sara. Hauska tutustua!",
+      "text": "Joo, hei! Minun nimeni on Sara. Hauska tutustua!",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/be3505a8074f6664.mp3",
+      "slowUrl": "/audio/be3505a8074f6664_slow.mp3",
+      "createdAt": "2026-12-24T09:14:40.836Z"
+    },
+    "elevenlabs:Kore:Tervetuloa! Tässä on keittiö. Onko sinulla kysymyksiä?": {
+      "key": "elevenlabs:Kore:Tervetuloa! Tässä on keittiö. Onko sinulla kysymyksiä?",
+      "text": "Tervetuloa! Tässä on keittiö. Onko sinulla kysymyksiä?",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/a050c951dc027acb.mp3",
+      "slowUrl": "/audio/a050c951dc027acb_slow.mp3",
+      "createdAt": "2026-12-24T09:14:42.142Z"
+    },
+    "elevenlabs:Kore:Kiitos! Missä pyykkitupa on?": {
+      "key": "elevenlabs:Kore:Kiitos! Missä pyykkitupa on?",
+      "text": "Kiitos! Missä pyykkitupa on?",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/3dec5ba8b25dbc04.mp3",
+      "slowUrl": "/audio/3dec5ba8b25dbc04_slow.mp3",
+      "createdAt": "2026-12-24T09:14:43.120Z"
+    },
+    "elevenlabs:Kore:Voinko käyttää tätä kaappia?": {
+      "key": "elevenlabs:Kore:Voinko käyttää tätä kaappia?",
+      "text": "Voinko käyttää tätä kaappia?",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/dba07930dda7170c.mp3",
+      "slowUrl": "/audio/dba07930dda7170c_slow.mp3",
+      "createdAt": "2026-12-24T09:14:44.114Z"
+    },
+    "elevenlabs:Kore:Hei! Kuinka voin auttaa tänään?": {
+      "key": "elevenlabs:Kore:Hei! Kuinka voin auttaa tänään?",
+      "text": "Hei! Kuinka voin auttaa tänään?",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/4a289754fc0e14cd.mp3",
+      "slowUrl": "/audio/4a289754fc0e14cd_slow.mp3",
+      "createdAt": "2026-12-24T09:14:45.087Z"
+    },
+    "elevenlabs:Kore:Hei! Minulla on aika kello kaksi.": {
+      "key": "elevenlabs:Kore:Hei! Minulla on aika kello kaksi.",
+      "text": "Hei! Minulla on aika kello kaksi.",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/fda509f20229e0e2.mp3",
+      "slowUrl": "/audio/fda509f20229e0e2_slow.mp3",
+      "createdAt": "2026-12-24T09:14:46.323Z"
+    },
+    "elevenlabs:Kore:Anteeksi, en voi hyvin. Tarvitsen apua.": {
+      "key": "elevenlabs:Kore:Anteeksi, en voi hyvin. Tarvitsen apua.",
+      "text": "Anteeksi, en voi hyvin. Tarvitsen apua.",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/dc28c6f5c53cb03e.mp3",
+      "slowUrl": "/audio/dc28c6f5c53cb03e_slow.mp3",
+      "createdAt": "2026-12-24T09:14:47.632Z"
+    },
+    "elevenlabs:Kore:Selvä, kiitos! Mikä sinun nimesi on?": {
+      "key": "elevenlabs:Kore:Selvä, kiitos! Mikä sinun nimesi on?",
+      "text": "Selvä, kiitos! Mikä sinun nimesi on?",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/54a7f38982039d4c.mp3",
+      "slowUrl": "/audio/54a7f38982039d4c_slow.mp3",
+      "createdAt": "2026-12-24T09:14:48.736Z"
+    },
+    "elevenlabs:Kore:Minun nimeni on Sara. Puhutko englantia?": {
+      "key": "elevenlabs:Kore:Minun nimeni on Sara. Puhutko englantia?",
+      "text": "Minun nimeni on Sara. Puhutko englantia?",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/1d07a49defbf30d0.mp3",
+      "slowUrl": "/audio/1d07a49defbf30d0_slow.mp3",
+      "createdAt": "2026-12-24T09:14:49.876Z"
+    },
+    "elevenlabs:Kore:asema": {
+      "key": "elevenlabs:Kore:asema",
+      "text": "asema",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/cbba3c7bde9aae5a.mp3",
+      "slowUrl": "/audio/cbba3c7bde9aae5a_slow.mp3",
+      "createdAt": "2026-12-24T09:14:50.660Z"
+    },
+    "elevenlabs:Kore:opiskelija": {
+      "key": "elevenlabs:Kore:opiskelija",
+      "text": "opiskelija",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/9220c4b8c32da736.mp3",
+      "slowUrl": "/audio/9220c4b8c32da736_slow.mp3",
+      "createdAt": "2026-12-24T09:14:51.446Z"
+    },
+    "elevenlabs:Kore:yksi": {
+      "key": "elevenlabs:Kore:yksi",
+      "text": "yksi",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/134a201a773b680e.mp3",
+      "slowUrl": "/audio/134a201a773b680e_slow.mp3",
+      "createdAt": "2026-12-24T09:14:52.137Z"
+    },
+    "elevenlabs:Kore:euro": {
+      "key": "elevenlabs:Kore:euro",
+      "text": "euro",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/c2979b03519426a0.mp3",
+      "slowUrl": "/audio/c2979b03519426a0_slow.mp3",
+      "createdAt": "2026-12-24T09:14:52.812Z"
+    },
+    "elevenlabs:Kore:juna": {
+      "key": "elevenlabs:Kore:juna",
+      "text": "juna",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/50e4c793a08481b3.mp3",
+      "slowUrl": "/audio/50e4c793a08481b3_slow.mp3",
+      "createdAt": "2026-12-24T09:14:53.522Z"
+    },
+    "elevenlabs:Kore:raitiovaunu": {
+      "key": "elevenlabs:Kore:raitiovaunu",
+      "text": "raitiovaunu",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/91e084109c7e08f4.mp3",
+      "slowUrl": "/audio/91e084109c7e08f4_slow.mp3",
+      "createdAt": "2026-12-24T09:14:54.254Z"
+    },
+    "elevenlabs:Kore:kahvi": {
+      "key": "elevenlabs:Kore:kahvi",
+      "text": "kahvi",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/02bd8c9318e0f297.mp3",
+      "slowUrl": "/audio/02bd8c9318e0f297_slow.mp3",
+      "createdAt": "2026-12-24T09:14:54.973Z"
+    },
+    "elevenlabs:Kore:tuli": {
+      "key": "elevenlabs:Kore:tuli",
+      "text": "tuli",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/3c283dc33359a097.mp3",
+      "slowUrl": "/audio/3c283dc33359a097_slow.mp3",
+      "createdAt": "2026-12-24T09:14:55.670Z"
+    },
+    "elevenlabs:Kore:tuuli": {
+      "key": "elevenlabs:Kore:tuuli",
+      "text": "tuuli",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/f96abef8a9636f0f.mp3",
+      "slowUrl": "/audio/f96abef8a9636f0f_slow.mp3",
+      "createdAt": "2026-12-24T09:14:56.428Z"
+    },
+    "elevenlabs:Kore:muta": {
+      "key": "elevenlabs:Kore:muta",
+      "text": "muta",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/4996dbdefb25f659.mp3",
+      "slowUrl": "/audio/4996dbdefb25f659_slow.mp3",
+      "createdAt": "2026-12-24T09:14:57.190Z"
+    },
+    "elevenlabs:Kore:muuta": {
+      "key": "elevenlabs:Kore:muuta",
+      "text": "muuta",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/8334c2e846e0063d.mp3",
+      "slowUrl": "/audio/8334c2e846e0063d_slow.mp3",
+      "createdAt": "2026-12-24T09:14:57.880Z"
+    },
+    "elevenlabs:Kore:tee": {
+      "key": "elevenlabs:Kore:tee",
+      "text": "tee",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/74547ad5ad55e628.mp3",
+      "slowUrl": "/audio/74547ad5ad55e628_slow.mp3",
+      "createdAt": "2026-12-24T09:14:58.588Z"
+    },
+    "elevenlabs:Kore:teetä": {
+      "key": "elevenlabs:Kore:teetä",
+      "text": "teetä",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/17b9e7b0370d799e.mp3",
+      "slowUrl": "/audio/17b9e7b0370d799e_slow.mp3",
+      "createdAt": "2026-12-24T09:14:59.649Z"
+    },
+    "elevenlabs:Kore:mato": {
+      "key": "elevenlabs:Kore:mato",
+      "text": "mato",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/de95fdb42dc1a4a1.mp3",
+      "slowUrl": "/audio/de95fdb42dc1a4a1_slow.mp3",
+      "createdAt": "2026-12-24T09:15:00.730Z"
+    },
+    "elevenlabs:Kore:matto": {
+      "key": "elevenlabs:Kore:matto",
+      "text": "matto",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/39ec720a06169cc0.mp3",
+      "slowUrl": "/audio/39ec720a06169cc0_slow.mp3",
+      "createdAt": "2026-12-24T09:15:01.476Z"
+    },
+    "elevenlabs:Kore:kuka": {
+      "key": "elevenlabs:Kore:kuka",
+      "text": "kuka",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/f8d6d8902fe6fc5e.mp3",
+      "slowUrl": "/audio/f8d6d8902fe6fc5e_slow.mp3",
+      "createdAt": "2026-12-24T09:15:02.251Z"
+    },
+    "elevenlabs:Kore:kisa": {
+      "key": "elevenlabs:Kore:kisa",
+      "text": "kisa",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/f313ce306ff069e0.mp3",
+      "slowUrl": "/audio/f313ce306ff069e0_slow.mp3",
+      "createdAt": "2026-12-24T09:15:03.220Z"
+    },
+    "elevenlabs:Kore:kissa": {
+      "key": "elevenlabs:Kore:kissa",
+      "text": "kissa",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/116a17b84d8239b4.mp3",
+      "slowUrl": "/audio/116a17b84d8239b4_slow.mp3",
+      "createdAt": "2026-12-24T09:15:03.971Z"
+    },
+    "elevenlabs:Kore:HELsinki": {
+      "key": "elevenlabs:Kore:HELsinki",
+      "text": "HELsinki",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/cee11e61a9062996.mp3",
+      "slowUrl": "/audio/cee11e61a9062996_slow.mp3",
+      "createdAt": "2026-12-24T09:15:04.689Z"
+    },
+    "elevenlabs:Kore:Yliopisto": {
+      "key": "elevenlabs:Kore:Yliopisto",
+      "text": "Yliopisto",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/ba95c6dd9665f92a.mp3",
+      "slowUrl": "/audio/ba95c6dd9665f92a_slow.mp3",
+      "createdAt": "2026-12-24T09:15:05.430Z"
+    },
+    "elevenlabs:Kore:Opiskelija": {
+      "key": "elevenlabs:Kore:Opiskelija",
+      "text": "Opiskelija",
+      "provider": "elevenlabs",
+      "voice": "Kore",
+      "model": "eleven_multilingual_v2",
+      "normalUrl": "/audio/622841069d0fee97.mp3",
+      "slowUrl": "/audio/622841069d0fee97_slow.mp3",
+      "createdAt": "2026-12-24T09:15:06.199Z"
+    }
+  }
+}

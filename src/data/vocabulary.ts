@@ -1,5 +1,5 @@
-import { PhraseItem } from "../types";
-import { LESSONS } from "./lessons";
+import type { PhraseItem } from "../types.ts";
+import { LESSONS } from "./lessons.ts";
 
 const EXTRA_VOCABULARY: PhraseItem[] = [
   {

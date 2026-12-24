@@ -1,4 +1,4 @@
-import { PracticeScenario } from "../types";
+import type { PracticeScenario } from "../types.ts";
 
 export const PRACTICE_SCENARIOS: PracticeScenario[] = [
   {

@@ -1,11 +1,11 @@
-import { LESSONS } from "./lessons";
-import { ALL_VOCABULARY } from "./vocabulary";
-import { PRACTICE_SCENARIOS } from "./practiceScenarios";
+import { LESSONS } from "./lessons.ts";
+import { ALL_VOCABULARY } from "./vocabulary.ts";
+import { PRACTICE_SCENARIOS } from "./practiceScenarios.ts";
 import {
   ALPHABET_SOUNDS,
   MINIMAL_PAIRS,
   STRESS_RHYTHM_EXAMPLES,
-} from "./pronunciationLab";
+} from "./pronunciationLab.ts";
 
 export function normalizeFinnishPhrase(text: string): string {
   return text.replace(/\s+/g, " ").trim();
