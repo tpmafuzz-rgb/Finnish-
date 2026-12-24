@@ -164,6 +164,8 @@ type DiskAudioEntry = {
   model: string;
   normalUrl: string;
   slowUrl: string;
+  packNormal?: string;
+  packSlow?: string;
   createdAt: string;
 };
 

@@ -38,6 +38,7 @@ import { FinnishFlagMark } from "./components/FinnishFlagMark";
 import {
   configureAudioDefaults,
   refreshAudioManifest,
+  prefetchAudioPack,
   TtsProvider,
 } from "./utils/audio";
 
@@ -79,6 +80,7 @@ export default function App() {
       });
 
     void refreshAudioManifest();
+    prefetchAudioPack("/audio/packs/pack-0.json");
 
     const voice = profile.teacherVoice || "Kore";
     pollTimer = setInterval(async () => {
@@ -87,7 +89,15 @@ export default function App() {
           `/api/audio/status?voice=${encodeURIComponent(voice)}`,
           { cache: "no-store" }
         );
-        if (!res.ok || !active) return;
+        const contentType = res.headers.get("content-type") || "";
+        if (!res.ok || !contentType.includes("json")) {
+          if (pollTimer) {
+            clearInterval(pollTimer);
+            pollTimer = null;
+          }
+          return;
+        }
+        if (!active) return;
         const status = await res.json();
         if (status?.generatedThisRun > 0) {
           void refreshAudioManifest();
@@ -97,7 +107,10 @@ export default function App() {
           pollTimer = null;
         }
       } catch {
-        // Ignore transient status fetch errors
+        if (pollTimer) {
+          clearInterval(pollTimer);
+          pollTimer = null;
+        }
       }
     }, 5000);
 

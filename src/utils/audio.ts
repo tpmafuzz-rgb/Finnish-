@@ -20,6 +20,8 @@ export interface ManifestAudioEntry {
   model: string;
   normalUrl: string;
   slowUrl: string;
+  packNormal?: string;
+  packSlow?: string;
 }
 
 interface CachedClip {
@@ -34,6 +36,9 @@ const MEM_CACHE_MAX = 150;
 
 const memoryCache = new Map<string, CachedClip>();
 const manifestMap = new Map<string, ManifestAudioEntry>();
+const packedClipMemory = new Map<string, string>();
+const loadedPackUrls = new Set<string>();
+const inFlightPackLoads = new Map<string, Promise<boolean>>();
 
 let defaultVoice: TeacherVoice = "Kore";
 let defaultAudioSpeed: "clear" | "gentle" = "clear";
@@ -67,6 +72,15 @@ function isSafeLocalAudioUrl(url: unknown): url is string {
   return typeof url === "string" && /^\/audio\/[a-f0-9]{16}(?:_slow)?\.mp3$/.test(url);
 }
 
+function isSafePackUrl(url: unknown): url is string {
+  return typeof url === "string" && /^\/audio\/packs\/pack-[0-9]{1,3}\.json$/.test(url);
+}
+
+function clipKeyFromAudioUrl(url: string): string {
+  const filename = url.split("/").pop() || "";
+  return filename.replace(/\.mp3$/, "");
+}
+
 function resolveLocalAudioUrl(url: string): string {
   const base = (import.meta.env?.BASE_URL || "/").replace(/\/+$/, "/");
   return `${base}${url.replace(/^\/+/, "")}`;
@@ -94,11 +108,60 @@ function hydrateManifestEntries(entries: unknown): number {
         model: typeof entry.model === "string" ? entry.model : "",
         normalUrl: entry.normalUrl,
         slowUrl: entry.slowUrl,
+        packNormal: isSafePackUrl(entry.packNormal) ? entry.packNormal : undefined,
+        packSlow: isSafePackUrl(entry.packSlow) ? entry.packSlow : undefined,
       });
       loaded += 1;
     }
   }
   return loaded;
+}
+
+async function loadAudioPack(packUrl: string): Promise<boolean> {
+  if (!isSafePackUrl(packUrl)) return false;
+  if (loadedPackUrls.has(packUrl)) return true;
+
+  const existing = inFlightPackLoads.get(packUrl);
+  if (existing) return existing;
+
+  const promise = (async () => {
+    try {
+      const res = await fetch(resolveLocalAudioUrl(packUrl), { cache: "force-cache" });
+      if (!res.ok) return false;
+      const contentType = res.headers.get("content-type") || "";
+      if (!contentType.includes("json")) return false;
+      const data = await res.json();
+      if (!data || typeof data !== "object") return false;
+      let count = 0;
+      for (const [clipKey, b64] of Object.entries(data as Record<string, unknown>)) {
+        if (
+          /^[a-f0-9]{16}(?:_slow)?$/.test(clipKey) &&
+          typeof b64 === "string" &&
+          b64.length > 0
+        ) {
+          packedClipMemory.set(clipKey, b64);
+          count += 1;
+        }
+      }
+      if (count > 0) {
+        loadedPackUrls.add(packUrl);
+        return true;
+      }
+      return false;
+    } catch {
+      return false;
+    } finally {
+      inFlightPackLoads.delete(packUrl);
+    }
+  })();
+
+  inFlightPackLoads.set(packUrl, promise);
+  return promise;
+}
+
+export function prefetchAudioPack(packUrl = "/audio/packs/pack-0.json"): void {
+  if (!isSafePackUrl(packUrl) || loadedPackUrls.has(packUrl)) return;
+  void loadAudioPack(packUrl);
 }
 
 // Seed synchronously from the bundled manifest so ALL 193 studio phrases work
@@ -562,15 +625,42 @@ export async function playFinnishAudio(
   if (preference === "auto") {
     onStageChange?.("loading");
 
-    // 1. Instant path: play pre-downloaded server-mastered MP3 (dedicated _slow.mp3 works on 100% of phones & browsers!)
+    // 1. Instant path: play pre-downloaded studio ElevenLabs clip from bundled JSON audio pack
+    // (works identically on Netlify/GitHub Pages/Vercel even when binary MP3 files are stripped!)
     const manifestEntry = findManifestEntry(voice, normalizedText);
     if (manifestEntry) {
-      const targetUrl = resolveLocalAudioUrl(
-        slow ? manifestEntry.slowUrl : manifestEntry.normalUrl
-      );
+      const rawUrl = slow ? manifestEntry.slowUrl : manifestEntry.normalUrl;
+      const packUrl = slow ? manifestEntry.packSlow : manifestEntry.packNormal;
       const source: "elevenlabs" | "gemini-tts" =
         manifestEntry.provider === "elevenlabs" ? "elevenlabs" : "gemini-tts";
       const rate = slow ? 1.0 : defaultAudioSpeed === "gentle" ? 0.88 : 1.0;
+
+      if (packUrl) {
+        const clipKey = clipKeyFromAudioUrl(rawUrl);
+        let clipBase64 = packedClipMemory.get(clipKey);
+        if (!clipBase64) {
+          await loadAudioPack(packUrl);
+          if (myToken !== playbackToken) {
+            return { ok: true, source, cancelled: true };
+          }
+          clipBase64 = packedClipMemory.get(clipKey);
+        }
+        if (clipBase64) {
+          try {
+            const blob = base64ToBlob(clipBase64, "audio/mpeg");
+            const objectUrl = URL.createObjectURL(blob);
+            return await playAudioElement(objectUrl, rate, source, myToken, {
+              revokeOnFinish: true,
+              onStage: onStageChange,
+            });
+          } catch {
+            // Fall through to direct MP3 URL / API fallback
+          }
+        }
+      }
+
+      // Secondary path: direct server-mastered MP3 (used for newly generated live clips without a pack)
+      const targetUrl = resolveLocalAudioUrl(rawUrl);
       try {
         return await playAudioElement(targetUrl, rate, source, myToken, {
           onStage: onStageChange,
